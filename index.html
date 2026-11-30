@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Joy's European Master's Playbook — Autumn 2028</title>
+    <title>Joy’s Study Guide · European master’s programmes</title>
     <meta
       name="description"
       content="Joy Akinyi’s guide to European master’s programmes in public health and youth wellbeing for autumn 2028. Compare admissions, funding and the money needed before travel."
@@ -11,7 +11,7 @@
 
     <!-- WhatsApp / iMessage / Social Link Preview Metadata -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Joy's European Master's Playbook (Autumn 2028)" />
+    <meta property="og:title" content="Joy’s Study Guide · Autumn 2028" />
     <meta
       property="og:description"
       content="Compare European master’s programmes for autumn 2028, check scholarship requirements and plan for tuition and living costs."
@@ -26,80 +26,120 @@
       rel="stylesheet"
     />
 
+    <meta name="theme-color" content="#f8f7f2" />
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./explorer.css" />
+    <link rel="stylesheet" href="./planner.css" />
   </head>
   <body>
-    <!-- Sticky Navigation -->
+    <a class="skip-link" href="#programs">Skip to programmes</a>
     <header class="topbar">
       <div class="container topbar-inner">
-        <a href="#top" class="brand">
-          <span class="brand-mark">J</span>
-          <span>Joy's Master's Playbook · 2028</span>
+        <a href="#top" class="brand" aria-label="Joy’s Study Guide, home">
+          <span class="brand-mark" aria-hidden="true">J<span>.</span></span>
+          <span>Joy’s <span class="brand-long">Study </span>Guide</span>
         </a>
-
-        <nav class="nav-links" aria-label="Primary sections">
-          <a href="#programs">Programmes</a>
-          <a href="#costs">Costs &amp; permits</a>
+        <nav class="nav-links" aria-label="Guide sections">
+          <a href="#programs" aria-current="location">Programmes</a>
+          <a href="#costs" aria-label="Costs and permits">Costs<span class="nav-long">&nbsp;&amp; permits</span></a>
           <a href="#hours">Work log</a>
           <a href="#roadmap">Timeline</a>
         </nav>
-
         <div class="nav-actions">
-          <button class="icon-btn" id="shareBtn" type="button">↗ Share</button>
-          <button class="icon-btn" id="printBtn" type="button">🖨 Save guide PDF</button>
-          <button class="icon-btn" id="themeToggle" type="button">☾ Dark</button>
+          <a href="#programs" class="saved-link" id="navShortlist">
+            <span class="saved-mark" aria-hidden="true"></span>
+            Shortlist <span class="saved-count num" data-shortlist-count>0</span>
+          </a>
+          <details class="guide-tools" id="guideTools">
+            <summary aria-label="Guide options" title="Guide options"><span aria-hidden="true">•••</span></summary>
+            <div class="tools-list">
+              <button id="shareBtn" type="button">Share guide</button>
+              <button id="printBtn" type="button">Print or save PDF</button>
+              <button id="themeToggle" type="button">Use dark theme</button>
+            </div>
+          </details>
         </div>
       </div>
     </header>
 
     <main id="top">
-      <!-- Hero Section -->
-      <section class="hero">
+      <div class="container"><p class="shortlist-note" id="storageNotice" role="status" hidden>Browser storage is unavailable. Your changes may be lost when you leave.</p></div>
+      <section class="hero" aria-labelledby="guideTitle">
         <div class="container">
-          <p class="shortlist-note" id="storageNotice" role="status" hidden>Browser storage is unavailable. You can use the guide for this session, but your changes may be lost when you leave.</p>
-          <div class="eyebrow">Autumn 2028 entry</div>
-          <h1>Joy’s guide to studying public health in Europe</h1>
-          <p class="hero-lead">
-            With a psychology degree from the University of Nairobi expected in 2027, you can build on your
-            experience in counselling through a master’s in public health, prevention or youth wellbeing. These
-            courses lead toward research, policy and community work. Clinical practice has separate licensing requirements.
-          </p>
-          <div class="strategy-grid">
-            <div class="strategy-card">
-              <h3>Three programmes to start with</h3>
-              <p>Look at health promotion at Karolinska, the social determinants of health at Stockholm, and
-                the international public health pathways at Europubhealth+. Compare their methods requirements
-                and English evidence in the <a href="#programs">programme explorer</a>.</p>
+          <div class="guide-cover">
+            <img class="cover-photo" src="./assets/stockholm.webp" width="1500" height="1000" alt="Riddarholmen’s church spire and waterfront buildings in Stockholm." fetchpriority="high" />
+            <div class="cover-content">
+              <p class="cover-intake">Master’s guide <span aria-hidden="true">/</span> Autumn 2028</p>
+              <h1 id="guideTitle">Public health<br><em>in Europe.</em></h1>
+              <p class="hero-lead">Plan your next step from psychology at the University of Nairobi to a master’s in public health or youth wellbeing.</p>
+              <div class="cover-actions">
+                <a class="primary-action" href="#programs">Explore programmes <span aria-hidden="true">↓</span></a>
+                <a class="secondary-action" href="#costs">Compare costs <span aria-hidden="true">→</span></a>
+              </div>
             </div>
-            <div class="strategy-card">
-              <h3>Choose your Swedish first preference</h3>
-              <p>Sweden offers one master’s place through its central selection. Karolinska, Umeå and
-                Gothenburg require first priority for the university scholarships listed here.
-                <a href="https://www.universityadmissions.se/en/apply-to-masters/rank-your-selections-masters/">How ranking works</a></p>
-            </div>
-            <div class="strategy-card">
-              <h3>Check the cash you need upfront</h3>
-              <p>Add unpaid tuition, living funds and arrival costs before counting on student work.
-                NTNU’s published tuition and living-funds figures together exceed the guide’s €14,500
-                planning ceiling. <a href="#costs">Compare country costs</a></p>
-            </div>
+            <a href="#photoCredit" class="photo-location"><span aria-hidden="true">◉</span> Riddarholmen, Stockholm</a>
           </div>
+          <nav class="starting-picks" aria-label="Suggested starting programmes">
+            <span>Start with</span>
+            <a href="#card-ki-mph" data-open-programme="ki-mph">Karolinska Institutet <span aria-hidden="true">↘</span></a>
+            <a href="#card-su-mph" data-open-programme="su-mph">Stockholm University <span aria-hidden="true">↘</span></a>
+            <a href="#card-emjm-europubhealth" data-open-programme="emjm-europubhealth">Europubhealth+ <span aria-hidden="true">↘</span></a>
+          </nav>
         </div>
       </section>
 
       <!-- Interactive Program Explorer -->
-      <section class="section" id="programs">
+      <section class="section" id="programs" aria-labelledby="explorerTitle">
         <div class="container">
-          <div class="section-header">
+          <div class="explorer-heading">
             <div>
-              <h2>Programme explorer</h2>
-              <p class="section-subtitle">
-                Compare admission requirements, fee examples and published funding routes. Each card identifies
-                its application dates or the next date to check. Save a shortlist on this device.
-              </p>
+              <h2 id="explorerTitle">Programme explorer</h2>
+              <p>Compare fees and entry requirements, then save your shortlist on this device.</p>
             </div>
+            <a href="#scholarshipNotes" class="explorer-notes-link" data-open-scholarship-notes>Scholarship restrictions <span aria-hidden="true">↘</span></a>
           </div>
 
+          <form class="explorer-filters" id="explorerFilters" role="search" aria-label="Filter programmes">
+            <div class="explorer-fields">
+              <label class="explorer-field explorer-search">
+                <span>Search</span>
+                <input type="search" id="programSearch" placeholder="University, subject or scholarship" autocomplete="off">
+              </label>
+              <label class="explorer-field">
+                <span>Destination</span>
+                <select id="regionFilter">
+                  <option value="">All destinations</option>
+                  <option>Sweden</option><option>Norway</option><option>Denmark</option>
+                  <option>Finland</option><option>Estonia</option><option>Germany</option>
+                  <option value="European consortium">European consortium</option>
+                </select>
+              </label>
+              <label class="explorer-field">
+                <span>Funding</span>
+                <select id="fundingFilter">
+                  <option value="">All funding</option>
+                  <option value="full-stipend">Tuition + stipend</option>
+                  <option value="waiver">Waiver or discount</option>
+                  <option value="low-tuition">Base tuition up to about €3,000/year</option>
+                </select>
+              </label>
+            </div>
+            <div class="explorer-filter-actions">
+              <label class="explorer-check"><input type="checkbox" id="englishFilter">UoN degree can meet the English requirement</label>
+              <label class="explorer-check"><input type="checkbox" id="savedFilter">Saved only <span class="saved-count" data-shortlist-count>0</span></label>
+              <button type="button" id="clearFilters" class="explorer-clear" hidden>Clear filters</button>
+            </div>
+          </form>
+
+          <p class="explorer-count" id="resultsCount" role="status"></p>
+          <p class="shortlist-note" id="retiredShortlist" hidden>An earlier saved option moved off the active list.
+            See <a href="#scholarshipNotes" id="openScholarshipNotes" data-open-scholarship-notes>scholarship restrictions and closed programmes</a>.</p>
+          <div class="explorer-empty" id="emptyResults" hidden>
+            <h3 id="emptyTitle"></h3>
+            <p id="emptyMessage"></p>
+            <button type="button" class="btn-secondary" id="emptyReset">Clear filters</button>
+          </div>
+          <div class="programs-grid" id="programsGrid"></div>
           <details class="eligibility-notes" id="scholarshipNotes">
             <summary>Scholarship restrictions and closed programmes</summary>
             <ul>
@@ -130,120 +170,75 @@
                 · <a href="https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777">DAAD EPOS</a></li>
             </ul>
           </details>
-
-          <div class="filters-bar">
-            <div class="filter-row" id="regionFilters">
-              <span class="filter-label">Destination</span>
-              <button class="chip active" data-region="All" type="button">All destinations</button>
-              <button class="chip" data-region="Sweden" type="button">🇸🇪 Sweden</button>
-              <button class="chip" data-region="Norway" type="button">🇳🇴 Norway</button>
-              <button class="chip" data-region="Denmark" type="button">🇩🇰 Denmark</button>
-              <button class="chip" data-region="Finland" type="button">🇫🇮 Finland</button>
-              <button class="chip" data-region="Estonia" type="button">🇪🇪 Estonia</button>
-              <button class="chip" data-region="Wider Europe" type="button">🇪🇺 Wider Europe</button>
-              <button class="chip" data-region="Starred" type="button">★ My Shortlist</button>
-            </div>
-
-            <div class="filter-row" id="fundingFilters">
-              <span class="filter-label">Funding</span>
-              <button class="chip active" data-funding="all" type="button">All routes</button>
-              <button class="chip" data-funding="full-stipend" type="button">Tuition + stipend route</button>
-              <button class="chip" data-funding="low-tuition" type="button">Base tuition up to about €3,000/year</button>
-              <button class="chip" data-funding="waiver" type="button">Tuition waiver or discount</button>
-            </div>
-
-            <div class="filter-row" id="ieltsFilters">
-              <span class="filter-label">English Test</span>
-              <button class="chip active" data-ielts="all" type="button">Show All</button>
-              <button class="chip" data-ielts="waived" type="button">UoN degree can meet English requirement</button>
-            </div>
-
-            <div class="search-row">
-              <input
-                type="search"
-                id="programSearch"
-                class="search-input"
-                placeholder="Search by university, subject or scholarship"
-                aria-label="Search programmes"
-              />
-              <span class="results-meta num" id="resultsCount" aria-live="polite"></span>
-            </div>
-          </div>
-
-          <p class="shortlist-note" id="retiredShortlist" hidden>An earlier saved option has moved off the active list.
-            See <a href="#scholarshipNotes" id="openScholarshipNotes">scholarship restrictions and closed programmes</a>.</p>
-          <p class="shortlist-note" id="emptyResults" hidden></p>
-          <div class="programs-grid" id="programsGrid"></div>
         </div>
       </section>
 
-      <!-- Country Cost, Visa Bank Proof & Work Simulator -->
-      <section class="section" id="costs">
+      <section class="section" id="costs" aria-labelledby="costsHeading">
         <div class="container">
           <div class="section-header">
             <div>
-              <h2>Costs, work and residence permits</h2>
-              <p class="section-subtitle">
-                Select a country for its published tuition, living-funds requirements and work rules. Use the listed
-                years when budgeting and check the applicable rate before applying.
-              </p>
+              <h2 id="costsHeading">Costs &amp; permits</h2>
+              <p class="section-subtitle">Compare published fees, living funds and work rules. Amounts use the years shown in each country’s guidance.</p>
             </div>
           </div>
-
-          <div class="sim-layout">
-            <div class="country-tabs" id="countryTabs" role="group" aria-label="Country"></div>
-            <div id="simPanel"></div>
+          <div class="country-controls">
+            <label>Country<select id="primaryCountry" aria-controls="simPanel countryComparison"></select></label>
+            <label>Compare with<select id="secondaryCountry" aria-controls="simPanel countryComparison"></select></label>
           </div>
+          <div id="simPanel"></div>
+          <div id="countryComparison" hidden></div>
         </div>
       </section>
 
       <!-- Experience tracker -->
-      <section class="section" id="hours">
+      <section class="section" id="hours" aria-labelledby="hoursHeading">
         <div class="container">
           <div class="section-header">
             <div>
-              <h2>Swedish Institute work experience tracker</h2>
+              <h2 id="hoursHeading">Work experience log</h2>
               <p class="section-subtitle">Track completed work against the 3,000-hour benchmark in SI’s 2027/28 call for Kenyan applicants. Check the 2028/29 call when it opens.</p>
             </div>
           </div>
           <div class="hours-grid">
             <div class="calc-card">
-              <h3>Your work record</h3>
-              <p>Enter average hours per week and weeks actually worked for each employer. Tick the confirmation when you have checked the role against SI’s rules and can document those hours. Entries save on this device.</p>
-              <p id="hoursSaveNote" role="status" hidden>Your browser could not save this log. Copy your entries before closing the page.</p>
-              <template id="experienceRow">
-                <div class="org-row" role="group">
-                  <div class="org-row-header num"><span data-employer-label></span><strong data-row-hours></strong></div>
-                  <p data-import-note hidden>Imported from the previous tracker. Check the sample details against your own records before confirming this entry.</p>
-                  <div class="org-inputs">
-                    <label>Employer name<input type="text" data-field="name"></label>
-                    <label>Hours per week<input type="number" data-field="hrsPerWeek" min="0" max="168" step="any"></label>
-                    <label>Weeks worked<input type="number" data-field="weeks" min="0" step="any"></label>
-                  </div>
-                  <div class="org-checks">
-                    <label><input type="checkbox" data-field="documented">I can document these hours as qualifying SI work.</label>
-                  </div>
-                  <details>
-                    <summary>Work dates, referee and leadership</summary>
-                    <label>Period worked<input type="text" data-field="period" placeholder="e.g. June to August 2027"></label>
-                    <label>Referee or supervisor<input type="text" data-field="referee"></label>
-                    <div class="org-checks">
-                      <label><input type="checkbox" data-field="stamped">Employer stamp recorded</label>
-                      <label><input type="checkbox" data-field="leadership">Includes leadership responsibilities</label>
-                    </div>
-                  </details>
-                </div>
-              </template>
-              <div id="orgRows"></div>
               <div class="meter-wrap num">
-                <strong id="totalHoursText">0 documented hours</strong>
+                <h3 id="totalHoursText">0 documented hours</h3>
                 <div class="meter-bar-bg" id="hoursMeter" role="progressbar" aria-label="Documented SI work hours" aria-valuemin="0" aria-valuemax="3000" aria-valuenow="0">
                   <div class="meter-bar-fill" id="hoursMeterFill" style="width: 0%"></div>
                 </div>
                 <p id="hoursSummary" aria-live="polite"></p>
               </div>
+              <h3 class="employers-heading">Employers</h3>
+              <p>Enter the hours you actually worked. Confirm a role once you have checked SI’s rules and can document it. Your log saves on this device.</p>
+              <p id="hoursSaveNote" role="status" hidden>Your browser could not save this log. Copy your entries before closing the page.</p>
+              <template id="experienceRow">
+                <details class="org-row" data-print-open>
+                  <summary class="org-row-header num"><span data-employer-label></span><span data-row-hours></span></summary>
+                  <div class="employer-fields">
+                    <p data-import-note hidden>Imported from the previous tracker. Check the sample details against your own records before confirming this entry.</p>
+                    <div class="org-inputs">
+                      <label>Employer name<input type="text" data-field="name"></label>
+                      <label>Hours per week<input type="number" data-field="hrsPerWeek" min="0" max="168" step="any"></label>
+                      <label>Weeks worked<input type="number" data-field="weeks" min="0" step="any"></label>
+                    </div>
+                    <div class="org-checks">
+                      <label><input type="checkbox" data-field="documented">I can document these hours as qualifying SI work.</label>
+                    </div>
+                    <details class="evidence-fields" data-print-open>
+                      <summary>Work dates, referee and leadership</summary>
+                      <label>Period worked<input type="text" data-field="period" placeholder="e.g. June to August 2027"></label>
+                      <label>Referee or supervisor<input type="text" data-field="referee"></label>
+                      <div class="org-checks">
+                        <label><input type="checkbox" data-field="stamped">Employer stamp recorded</label>
+                        <label><input type="checkbox" data-field="leadership">Includes leadership responsibilities</label>
+                      </div>
+                    </details>
+                  </div>
+                </details>
+              </template>
+              <div id="orgRows"></div>
             </div>
-            <div class="rules-card">
+            <aside class="rules-card" aria-label="How the scholarship schemes count work">
               <h3>What counts for SI</h3>
               <p>The 2027/28 call required Kenyan applicants to document 3,000 hours from up to three employers before February 2027. SI lists employment, freelancing and entrepreneurship. Check a course practicum or unpaid placement against the rules before counting it.</p>
               <p>Record leadership duties separately, including relevant civil-society roles. Work hours that included leadership count once. Follow the application year’s instructions for referee signatures, stamps and acceptable alternatives.</p>
@@ -251,17 +246,17 @@
               <h3>Chevening after graduation</h3>
               <p>Chevening requires 2,800 hours after completing your undergraduate degree, earned over at least two years. With a 2027 degree, revisit this route after the two-year mark. This SI total tracks a different requirement.</p>
               <p><a class="btn-link" href="https://www.chevening.org/scholarships/who-can-apply/work-experience/" target="_blank" rel="noopener noreferrer">Chevening work rules ↗</a></p>
-            </div>
+            </aside>
           </div>
         </div>
       </section>
 
       <!-- Chronological Execution Roadmap -->
-      <section class="section" id="roadmap" style="border-bottom: none;">
+      <section class="section" id="roadmap" aria-labelledby="roadmapHeading">
         <div class="container">
           <div class="section-header">
             <div>
-              <h2>Application timeline</h2>
+              <h2 id="roadmapHeading">Application timeline</h2>
               <p class="section-subtitle">
                 Use these reminders from December 2026 to autumn 2028. Published dates are identified in the checklist.
                 Your progress saves on this device.
@@ -270,10 +265,20 @@
           </div>
 
           <div class="progress-banner">
-            <strong class="num" id="roadmapStatus"></strong>
-            <button class="btn-secondary" id="resetChecklist" type="button">Reset checklist</button>
+            <div class="timeline-progress">
+              <strong class="num" id="roadmapStatus" aria-live="polite"></strong>
+              <progress id="roadmapProgress" aria-label="Application milestones completed" max="18" value="0"></progress>
+            </div>
+            <div class="timeline-actions">
+              <button class="btn-secondary" id="resumeChecklist" type="button">Next unfinished task</button>
+              <button class="reset-action" id="resetChecklist" type="button">Reset progress</button>
+            </div>
+            <div id="resetPrompt" hidden>
+              <span>Clear all completed milestones?</span>
+              <button id="keepChecklist" class="btn-secondary" type="button">Keep progress</button>
+              <button id="clearChecklist" class="reset-action" type="button">Clear all</button>
+            </div>
           </div>
-
           <div class="timeline-list" id="roadmapList"></div>
         </div>
       </section>
@@ -281,8 +286,9 @@
 
     <footer class="footer">
       <div class="container footer-inner">
-        <span>Prepared for <strong>Joy Akinyi</strong> · Public Health &amp; Youth/Wellbeing Master's Guide</span>
-        <span>Sources checked 30 November 2026 · Target intake autumn 2028</span>
+        <div><strong>Joy’s Study Guide</strong><br>Admissions and funding sources checked 30 November 2026.</div>
+        <p id="photoCredit"><a href="https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Riddarholmen-01.jpg">Photo by CEphoto, Uwe Aranas</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and cropped for display.</p>
+        <a class="back-top" href="#top">Back to top ↑</a>
       </div>
     </footer>
 

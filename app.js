@@ -365,10 +365,10 @@ const COUNTRIES = [
     headline: "Sweden · Budget for the award you receive",
     summary: "A Swedish Institute (SI) scholarship can cover tuition and living costs. A university tuition award leaves rent and daily expenses to you. Several universities require first place in your ranking for their own award.",
     metrics: [
-      { label: "SI award · 2027/28 call", value: "Tuition + SEK 12,000/month", note: "Kenyan recipients may also qualify for a one-time SEK 15,000 travel grant. Check the 2028/29 programme list when published." },
-      { label: "Living funds · 2026 rate", value: "SEK 10,656/month", note: "Use the rate for the permit application year and the number of months requested. A qualifying scholarship can document support." },
-      { label: "Student work", value: "15 hours/week in term", note: "General limit for new master’s permits from 11 June 2026. Summer months and certain academic work have exceptions." },
-      { label: "After graduation", value: "Up to 1 year", note: "Eligible graduates can apply for a separate permit to seek work or explore starting a business." }
+      { group: "fees", label: "SI award · 2027/28 call", value: "Tuition + SEK 12,000/month", note: "Kenyan recipients may also qualify for a one-time SEK 15,000 travel grant. Check the 2028/29 programme list when published." },
+      { group: "funds", label: "Living funds · 2026 rate", value: "SEK 10,656/month", note: "Use the rate for the permit application year and the number of months requested. A qualifying scholarship can document support." },
+      { group: "work", label: "Student work", value: "15 hours/week in term", note: "General limit for new master’s permits from 11 June 2026. Summer months and certain academic work have exceptions." },
+      { group: "stay", label: "After graduation", value: "Up to 1 year", note: "Eligible graduates can apply for a separate permit to seek work or explore starting a business." }
     ],
     tip: "Rank the course you would take if it were your only Swedish offer. An offer removes lower-ranked choices. Check the first-choice rule for your preferred university award before submitting.",
     sources: [
@@ -385,10 +385,10 @@ const COUNTRIES = [
     headline: "Norway · Financing Childhood Studies at NTNU",
     summary: "NTNU asks for evidence of living funds with the admission application. After admission, self-funded students using the university deposit transfer their living funds and pay tuition separately.",
     metrics: [
-      { label: "Childhood Studies tuition", value: "NOK 27,375/year", note: "Published fee for 2027/28. Check the fee for your entering class and any semester charges." },
-      { label: "Living funds · 2026/27", value: "NOK 170,368", note: "NTNU explains how to document personal funds, sponsorship or approved funding with the application." },
-      { label: "First-year planning example", value: "NOK 197,743", note: "The two published figures combined, about €16,800 at an illustrative NOK 11.8 to €1, before fees, travel or arrival costs. Check the 2028 rates." },
-      { label: "Student work", value: "20 hours/week in term", note: "A qualifying study permit allows full-time work in the holidays." }
+      { group: "fees", label: "Childhood Studies tuition", value: "NOK 27,375/year", note: "Published fee for 2027/28. Check the fee for your entering class and any semester charges." },
+      { group: "funds", label: "Living funds · 2026/27", value: "NOK 170,368", note: "NTNU explains how to document personal funds, sponsorship or approved funding with the application." },
+      { group: "funds", label: "First-year planning example", value: "NOK 197,743", note: "The two published figures combined, about €16,800 at an illustrative NOK 11.8 to €1, before fees, travel or arrival costs. Check the 2028 rates." },
+      { group: "work", label: "Student work", value: "20 hours/week in term", note: "A qualifying study permit allows full-time work in the holidays." }
     ],
     tip: "Keep cash for the first weeks outside the deposit. In Trondheim, initial access is through a limited cash card. Request the balance once you have a Norwegian bank account.",
     sources: [
@@ -405,10 +405,10 @@ const COUNTRIES = [
     headline: "Estonia · Tuition, living costs and the trip to Cairo",
     summary: "Tallinn University’s Social Entrepreneurship MA charges €2,500 per semester at published rates. The school’s competitive fee awards cover one academic year, with a new ranking for the following year.",
     metrics: [
-      { label: "Tuition before discounts", value: "€5,000/year", note: "Non-EU students normally pay first-semester tuition before the final admission letter is issued." },
-      { label: "Rent and food estimate", value: "€550–€750/month", note: "The university estimates about €250 for a shared dorm place and €300–€500 for food. Add deposits, transport and personal costs." },
-      { label: "Study D-visa funds", value: "€880/month", note: "2026 benchmark for the requested visa period. Show the amount, regularity and sources of income for the previous three months." },
-      { label: "Student work", value: "Alongside full-time study", note: "There is no fixed hourly ceiling if work allows you to meet the full-time study requirements." }
+      { group: "fees", label: "Tuition before discounts", value: "€5,000/year", note: "Non-EU students normally pay first-semester tuition before the final admission letter is issued." },
+      { group: "funds", label: "Rent and food estimate", value: "€550–€750/month", note: "The university estimates about €250 for a shared dorm place and €300–€500 for food. Add deposits, transport and personal costs." },
+      { group: "funds", label: "Study D-visa funds", value: "€880/month", note: "2026 benchmark for the requested visa period. Show the amount, regularity and sources of income for the previous three months." },
+      { group: "work", label: "Student work", value: "Alongside full-time study", note: "There is no fixed hourly ceiling if work allows you to meet the full-time study requirements." }
     ],
     tip: "Cairo is currently the Estonian mission in Africa handling D visas. Budget for an in-person appointment there and check the consular route again before travel. A two-year degree also requires a study residence permit.",
     sources: [
@@ -428,10 +428,10 @@ const COUNTRIES = [
     headline: "Denmark · Check the Global Health funding call",
     summary: "The University of Copenhagen considers eligible applicants for government funding automatically. The university selects the participating programmes each year. Verify that Global Health is included for 2028.",
     metrics: [
-      { label: "Scholarship", value: "Annual programme selection", note: "Use the published award terms and your offer to budget the remaining tuition, living costs and overseas course expenses." },
-      { label: "Living funds · 2026 rate", value: "DKK 7,426/month", note: "Up to 12 months of evidence. SIRI also accepts paid first-semester tuition as proof of financial self-support for fee-paying students." },
-      { label: "Student work", value: "90 hours/calendar month", note: "For the state-approved route, September to May. Full-time work is allowed in June, July and August." },
-      { label: "After graduation", value: "Up to 1 year", note: "Ordinary master’s study-permit applications filed from 1 October 2026 follow the new job-seeking rule." }
+      { group: "fees", label: "Scholarship", value: "Annual programme selection", note: "Use the published award terms and your offer to budget the remaining tuition, living costs and overseas course expenses." },
+      { group: "funds", label: "Living funds · 2026 rate", value: "DKK 7,426/month", note: "Up to 12 months of evidence. SIRI also accepts paid first-semester tuition as proof of financial self-support for fee-paying students." },
+      { group: "work", label: "Student work", value: "90 hours/calendar month", note: "For the state-approved route, September to May. Full-time work is allowed in June, July and August." },
+      { group: "stay", label: "After graduation", value: "Up to 1 year", note: "Ordinary master’s study-permit applications filed from 1 October 2026 follow the new job-seeking rule." }
     ],
     tip: "Copenhagen requires international applicants to document at least 5 ECTS each in qualitative and quantitative methods. Include the compulsory overseas component in your travel budget.",
     sources: [
@@ -448,10 +448,10 @@ const COUNTRIES = [
     headline: "Finland · Add unpaid tuition to the living-funds requirement",
     summary: "For a first study permit, Migri asks for money for living expenses plus any unpaid first-year tuition. Expected earnings from finding work in Finland cannot be used for this initial proof.",
     metrics: [
-      { label: "First-year living funds", value: "€9,600", note: "Current benchmark of €800 per month for a standard year. Check Migri’s rate when you apply." },
-      { label: "Example with Turku tuition", value: "€19,600 for year one", note: "€9,600 for living costs plus €10,000 tuition if the early-payment discount applies. Add travel and insurance." },
-      { label: "Student work", value: "30 hours/week on average", note: "The average is calculated across the year. Work included in your degree has separate rules." },
-      { label: "After graduation", value: "Up to 2 years", note: "Eligible graduates may apply for a residence permit to seek work or start a business." }
+      { group: "funds", label: "First-year living funds", value: "€9,600", note: "Current benchmark of €800 per month for a standard year. Check Migri’s rate when you apply." },
+      { group: "fees", label: "Example with Turku tuition", value: "€19,600 for year one", note: "€9,600 for living costs plus €10,000 tuition if the early-payment discount applies. Add travel and insurance." },
+      { group: "work", label: "Student work", value: "30 hours/week on average", note: "The average is calculated across the year. Work included in your degree has separate rules." },
+      { group: "stay", label: "After graduation", value: "Up to 2 years", note: "Eligible graduates may apply for a residence permit to seek work or start a business." }
     ],
     tip: "Compare the full tuition invoice with the award letter before accepting. For year two, check any credit, language-study and scholarship application requirements.",
     sources: [
@@ -468,10 +468,10 @@ const COUNTRIES = [
     headline: "Germany · Price the specific degree",
     summary: "LMU Munich’s English-taught MSc Epidemiology accepts psychology graduates and charges a student-services fee. Other public health degrees can charge tuition. Hamburg’s MPH, for example, lists €7,200 for the programme.",
     metrics: [
-      { label: "LMU programme tuition", value: "€0", note: "Budget separately for the student-services fee and Munich housing. Applicants in Kenya should also allow for the GRE." },
-      { label: "Proof of living funds", value: "€11,904/year", note: "2026 benchmark. A blocked account is one accepted route, with €992 released monthly at this rate." },
-      { label: "Student work", value: "140 full or 280 half days", note: "Annual work allowance for international students. The federal portal also describes a 20-hour weekly option." },
-      { label: "After graduation", value: "Up to 18 months", note: "Eligible graduates may apply for a residence permit to look for qualified employment." }
+      { group: "fees", label: "LMU programme tuition", value: "€0", note: "Budget separately for the student-services fee and Munich housing. Applicants in Kenya should also allow for the GRE." },
+      { group: "funds", label: "Proof of living funds", value: "€11,904/year", note: "2026 benchmark. A blocked account is one accepted route, with €992 released monthly at this rate." },
+      { group: "work", label: "Student work", value: "140 full or 280 half days", note: "Annual work allowance for international students. The federal portal also describes a 20-hour weekly option." },
+      { group: "stay", label: "After graduation", value: "Up to 18 months", note: "Eligible graduates may apply for a residence permit to look for qualified employment." }
     ],
     tip: "For LMU, check the German grade equivalent and the GRE requirement before booking the exam. For other degrees, check teaching language and the non-EU tuition invoice individually.",
     sources: [
@@ -604,10 +604,6 @@ const ROADMAP_PHASES = [
 ];
 
 // State
-let activeRegion = "All";
-let activeFunding = "all";
-let activeIelts = "all";
-let searchQuery = "";
 let starredIds = loadShortlist();
 let activeCountryId = "sweden";
 let orgsState = loadHourEntries();
@@ -651,7 +647,7 @@ function updateThemeBtnLabel() {
   const btn = document.getElementById("themeToggle");
   if (!btn) return;
   const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-  btn.textContent = isDark ? "☀ Light" : "☾ Dark";
+  btn.textContent = isDark ? "Use light theme" : "Use dark theme";
 }
 
 function loadShortlist() {
@@ -670,95 +666,169 @@ function sourceLinks(sources) {
   return sources.map(source => `<a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.label}</a>`).join(" · ");
 }
 
+function normaliseSearch(text) {
+  return text.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase();
+}
+
+function setProgrammeDetails(id, open) {
+  const card = document.getElementById(`card-${id}`);
+  if (!card) return;
+  const details = document.getElementById(`details-${id}`);
+  details.classList.toggle("open", open);
+  const button = card.querySelector("[data-toggle]");
+  button.setAttribute("aria-expanded", String(open));
+  button.querySelector(".detail-action").textContent = open ? "Hide details" : "View details";
+}
+
+function resetExplorer(savedOnly = false) {
+  document.getElementById("explorerFilters").reset();
+  document.getElementById("savedFilter").checked = savedOnly;
+  renderPrograms();
+}
+
+function showShortlist() {
+  resetExplorer(true);
+}
+
+function showProgramme(id) {
+  if (!PROGRAMS.some(programme => programme.id === id)) return;
+  resetExplorer();
+  setProgrammeDetails(id, true);
+}
+
 function renderPrograms() {
   const grid = document.getElementById("programsGrid");
-  if (!grid.querySelector(".program-card")) {
+  if (!grid.children.length) {
     grid.innerHTML = PROGRAMS.map(p => `
-      <article class="program-card" id="card-${p.id}">
-        <div>
-          <div class="card-top">
-            <span class="country-badge">${p.flag} ${p.country} · ${p.duration}</span>
-            <button class="star-btn" type="button" data-star="${p.id}" aria-describedby="title-${p.id}">☆ Shortlist</button>
-          </div>
-          <div class="program-uni">${p.uni}</div>
-          <h3 class="program-title" id="title-${p.id}">${p.title}</h3>
-          <div class="badge-group"><span class="badge badge-pine">${p.focusTag}</span></div>
-          <p class="program-desc">${p.desc}</p>
+      <article class="program-card" id="card-${p.id}" aria-labelledby="title-${p.id}" tabindex="-1">
+        <div class="card-top">
+          <span class="programme-meta">${p.country} <span aria-hidden="true">·</span> ${p.duration}</span>
+          <button class="star-btn" type="button" data-star="${p.id}" aria-label="Save programme" aria-describedby="title-${p.id}">
+            <span class="save-symbol" aria-hidden="true">☆</span><span class="save-label">Save</span>
+          </button>
         </div>
-        <div>
-          <div class="card-stats num">
-            <div><span class="stat-label">Fees and funding</span><span class="stat-val">${p.tuitionText}</span></div>
-            <div><span class="stat-label">Application timing</span><span class="stat-val">${p.deadline}</span></div>
-          </div>
-          <div class="card-details" id="details-${p.id}">
-            <p><strong>English evidence.</strong> ${p.englishText}</p>
-            <ul>${p.highlights.map(h => `<li>${h}</li>`).join("")}</ul>
-            <p class="source-links">${sourceLinks(p.sources)}</p>
-          </div>
-          <div class="card-actions">
-            <button class="btn-secondary" type="button" data-toggle="${p.id}" aria-controls="details-${p.id}" aria-expanded="false">Entry and funding details ▾</button>
-            <a class="btn-link" href="${p.url}" target="_blank" rel="noopener noreferrer">Programme page ↗</a>
-          </div>
+        <div class="card-intro">
+          <p class="program-uni">${p.uni}</p>
+          <h3 class="program-title" id="title-${p.id}">${p.title}</h3>
+          <p class="programme-focus">${p.focusTag}</p>
+        </div>
+        <div class="card-fees">
+          <h4>Fees and funding</h4>
+          <p>${p.tuitionText}</p>
+        </div>
+        <div class="card-actions">
+          <button class="btn-secondary details-button" type="button" data-toggle="${p.id}" aria-controls="details-${p.id}" aria-expanded="false">
+            <span class="detail-action">View details</span><span class="details-chevron" aria-hidden="true"></span>
+          </button>
+          <a class="btn-link" href="${p.url}" target="_blank" rel="noopener noreferrer">Programme site <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="card-details" id="details-${p.id}">
+          <p class="program-desc">${p.desc}</p>
+          <dl class="programme-evidence">
+            <dt>Application timing</dt><dd>${p.deadline}</dd>
+            <dt>English evidence</dt><dd>${p.englishText}</dd>
+          </dl>
+          <ul>${p.highlights.map(h => `<li>${h}</li>`).join("")}</ul>
+          <p class="source-links">${sourceLinks(p.sources)}</p>
         </div>
       </article>`).join("");
   }
 
-  const query = searchQuery.trim().toLocaleLowerCase();
+  const terms = normaliseSearch(document.getElementById("programSearch").value.trim()).split(/\s+/).filter(Boolean);
+  const country = document.getElementById("regionFilter").value;
+  const funding = document.getElementById("fundingFilter").value;
+  const englishDegreeOnly = document.getElementById("englishFilter").checked;
+  const savedOnly = document.getElementById("savedFilter").checked;
+  const hasFilters = Boolean(terms.length || country || funding || englishDegreeOnly);
   let visibleCount = 0;
-  let starredCount = 0;
+  let savedCount = 0;
   for (const p of PROGRAMS) {
     const card = document.getElementById(`card-${p.id}`);
     const star = card.querySelector("[data-star]");
-    const isStarred = starredIds.includes(p.id);
-    const inRegion = activeRegion === "All" || activeRegion === p.region || (activeRegion === "Starred" && isStarred);
-    const fundingMatches = activeFunding === "all" || p.fundingPaths.includes(activeFunding);
-    const englishMatches = activeIelts === "all" || p.englishDegree;
-    const searchable = [p.country, p.uni, p.title, p.focusTag, p.desc, p.tuitionText, p.englishText, ...p.highlights, ...p.sources.map(s => s.label)].join(" ").toLocaleLowerCase();
-    card.hidden = !(inRegion && fundingMatches && englishMatches && searchable.includes(query));
-    card.classList.toggle("starred", isStarred);
-    star.classList.toggle("active", isStarred);
-    star.setAttribute("aria-pressed", String(isStarred));
-    star.textContent = isStarred ? "★ Shortlisted" : "☆ Shortlist";
-    if (isStarred) starredCount++;
+    const isSaved = starredIds.includes(p.id);
+    const searchable = normaliseSearch([p.country, p.region, p.uni, p.title, p.focusTag, p.desc, p.tuitionText, p.deadline, p.englishText, ...p.highlights, ...p.sources.map(s => s.label)].join(" "));
+    card.hidden = (savedOnly && !isSaved) || (country && country !== p.country)
+      || (funding && !p.fundingPaths.includes(funding)) || (englishDegreeOnly && !p.englishDegree)
+      || !terms.every(term => searchable.includes(term));
+    card.classList.toggle("starred", isSaved);
+    star.setAttribute("aria-pressed", String(isSaved));
+    star.querySelector(".save-symbol").textContent = isSaved ? "★" : "☆";
+    star.querySelector(".save-label").textContent = isSaved ? "Saved" : "Save";
+    if (isSaved) savedCount++;
     if (!card.hidden) visibleCount++;
   }
 
-  document.getElementById("resultsCount").textContent = `${visibleCount} of ${PROGRAMS.length} programmes · ${starredCount} shortlisted`;
-  const empty = document.getElementById("emptyResults");
-  empty.hidden = visibleCount > 0;
-  empty.textContent = activeRegion === "Starred" && !starredCount ? "Use ☆ Shortlist on a programme to save it here." : "No programmes match these filters. Try another destination or funding route.";
+  document.querySelectorAll("[data-shortlist-count]").forEach(el => { el.textContent = savedCount; });
+  const total = savedOnly ? savedCount : PROGRAMS.length;
+  const shown = visibleCount === total ? String(total) : `${visibleCount} of ${total}`;
+  const label = savedOnly ? "saved programme" : "programme";
+  document.getElementById("resultsCount").textContent = `${shown} ${label}${total === 1 ? "" : "s"}`;
+  document.getElementById("clearFilters").hidden = !hasFilters;
+  document.getElementById("emptyResults").hidden = visibleCount > 0;
+
+  const emptyShortlist = savedOnly && !savedCount;
+  document.getElementById("emptyTitle").textContent = emptyShortlist ? "Your shortlist is empty" : "No programmes match";
+  document.getElementById("emptyMessage").textContent = emptyShortlist
+    ? "Choose Save on a programme to keep it here."
+    : "Try a broader search or clear the filters to see more programmes.";
+  document.getElementById("emptyReset").textContent = emptyShortlist ? "Browse all programmes" : "Clear filters";
   const hasRetired = starredIds.some(id => !PROGRAMS.some(p => p.id === id));
-  document.getElementById("retiredShortlist").hidden = activeRegion !== "Starred" || !hasRetired;
+  document.getElementById("retiredShortlist").hidden = !savedOnly || !hasRetired;
+}
+
+function countryMetric(metric) {
+  return `<div class="metric-box">
+    <span class="label">${metric.label}</span><strong class="value">${metric.value}</strong><span class="note">${metric.note}</span>
+  </div>`;
+}
+
+function countryName(country) {
+  return country.name.slice(country.name.indexOf(" ") + 1);
 }
 
 function renderSimulator() {
-  const tabs = document.getElementById("countryTabs");
+  const primary = document.getElementById("primaryCountry");
+  const secondary = document.getElementById("secondaryCountry");
   const panels = document.getElementById("simPanel");
-  if (!tabs.children.length) {
-    tabs.innerHTML = COUNTRIES.map(c => `
-      <button class="country-tab" type="button" data-country="${c.id}" aria-controls="country-${c.id}">
-        <span><span class="country-tab-title">${c.name}</span><span class="country-tab-sub">${c.sub}</span></span>
-        <span aria-hidden="true">→</span>
-      </button>`).join("");
+  const comparison = document.getElementById("countryComparison");
+  if (!primary.options.length) {
+    const options = COUNTRIES.map(c => `<option value="${c.id}">${countryName(c)}</option>`).join("");
+    primary.innerHTML = options;
+    secondary.innerHTML = '<option value="">Choose another country</option>' + options;
     panels.innerHTML = COUNTRIES.map(c => `
       <section class="sim-panel" id="country-${c.id}" aria-labelledby="heading-${c.id}">
         <h3 id="heading-${c.id}">${c.headline}</h3>
         <p class="country-summary">${c.summary}</p>
-        <div class="sim-metrics num">
-          ${c.metrics.map(m => `<div class="metric-box">
-            <span class="label">${m.label}</span><span class="value">${m.value}</span><span class="note">${m.note}</span>
-          </div>`).join("")}
-        </div>
+        <div class="sim-metrics num">${c.metrics.map(countryMetric).join("")}</div>
         <p class="callout-box">${c.tip}</p>
         <p class="source-links">${sourceLinks(c.sources)}</p>
       </section>`).join("");
   }
-  for (const tab of tabs.children) {
-    const active = tab.dataset.country === activeCountryId;
-    tab.classList.toggle("active", active);
-    tab.setAttribute("aria-pressed", String(active));
-    document.getElementById(tab.getAttribute("aria-controls")).hidden = !active;
+  primary.value = activeCountryId;
+  if (secondary.value === activeCountryId) secondary.value = "";
+  for (const option of secondary.options) option.disabled = option.value === activeCountryId;
+  const second = COUNTRIES.find(c => c.id === secondary.value);
+  comparison.hidden = !second;
+  for (const panel of panels.children) {
+    panel.hidden = Boolean(second) || panel.id !== `country-${activeCountryId}`;
   }
+  if (!second) return;
+
+  const pair = [COUNTRIES.find(c => c.id === activeCountryId), second];
+  const groups = { fees: "Tuition and funding", funds: "Living funds and costs", work: "Student work", stay: "After graduation" };
+  comparison.innerHTML = `
+    <table class="country-matrix">
+      <caption>Country comparison</caption>
+      <thead><tr><th scope="col" class="metric-column">Budget and rules</th>${pair.map(c => `<th scope="col">${countryName(c)}</th>`).join("")}</tr></thead>
+      <tbody>${Object.entries(groups).map(([group, label]) => `
+        <tr><th scope="row">${label}</th>${pair.map(c => {
+          const metrics = c.metrics.filter(m => m.group === group);
+          return `<td>${metrics.length ? metrics.map(countryMetric).join("") : "No figure listed in the guide."}</td>`;
+        }).join("")}</tr>`).join("")}
+        <tr><th scope="row">Planning notes</th>${pair.map(c => `<td><p>${c.summary}</p><p>${c.tip}</p></td>`).join("")}</tr>
+        <tr><th scope="row">Official sources</th>${pair.map(c => `<td class="source-links">${sourceLinks(c.sources)}</td>`).join("")}</tr>
+      </tbody>
+    </table>`;
 }
 
 function hoursForEntry(entry) {
@@ -784,8 +854,7 @@ function renderHoursCalc() {
   const rows = orgsState.map((entry, idx) => {
     const row = template.content.firstElementChild.cloneNode(true);
     row.dataset.orgIdx = idx;
-    row.setAttribute("aria-label", `Employer ${idx + 1}`);
-    row.querySelector("[data-employer-label]").textContent = `Employer ${idx + 1}`;
+    row.open = entry.needsReview || (idx === 0 && !orgsState.some(e => e.name));
     row.querySelector("[data-import-note]").hidden = !entry.needsReview;
     row.querySelectorAll("[data-field]").forEach((input) => {
       const value = entry[input.dataset.field];
@@ -807,9 +876,12 @@ function updateHoursSummary() {
     const row = rows[idx];
     const confirm = row.querySelector('[data-field="documented"]');
     confirm.disabled = !entry.name.trim() || !hours;
-    row.querySelector("[data-row-hours]").textContent = hours === null
-      ? "Check the hours and weeks"
-      : `${formatHours(hours)} hours`;
+    row.querySelector("[data-employer-label]").textContent = entry.name.trim() || `Employer ${idx + 1}`;
+    const summary = row.querySelector("[data-row-hours]");
+    summary.textContent = hours === null ? "Check hours and weeks" : "No hours entered";
+    if (hours > 0) {
+      summary.textContent = `${formatHours(hours)} hours · ${entry.documented && !confirm.disabled ? "documented" : "unconfirmed"}`;
+    }
     if (hours === null) return;
     if (entry.documented && !confirm.disabled) documented += hours;
     else pending += hours;
@@ -826,39 +898,109 @@ function updateHoursSummary() {
 }
 
 function renderRoadmap() {
-  const listEl = document.getElementById("roadmapList");
-  const statusEl = document.getElementById("roadmapStatus");
-  if (!listEl || !statusEl) return;
+  const list = document.getElementById("roadmapList");
+  const firstRender = !list.children.length;
+  if (firstRender) {
+    list.innerHTML = ROADMAP_PHASES.map(phase => `
+      <details class="phase-card" data-print-open>
+        <summary>
+          <span class="phase-heading"><span class="phase-date">${phase.phase}</span><strong>${phase.title}</strong></span>
+          <span class="phase-count num"></span>
+        </summary>
+        <div class="phase-body">
+          ${phase.tasks.map(task => `<label class="task-item">
+            <input type="checkbox" data-task="${task.id}"><span>${task.text}</span>
+          </label>`).join("")}
+          <p class="source-links">${sourceLinks(phase.sources)}</p>
+        </div>
+      </details>`).join("");
+  }
 
-  let totalCount = 0;
   let doneCount = 0;
+  let taskCount = 0;
+  let firstIncomplete;
+  for (const phase of list.children) {
+    const boxes = phase.querySelectorAll("[data-task]");
+    let done = 0;
+    for (const box of boxes) {
+      box.checked = Boolean(completedTasks[box.dataset.task]);
+      box.closest("label").classList.toggle("done", box.checked);
+      if (box.checked) done++;
+    }
+    phase.querySelector(".phase-count").textContent = `${done}/${boxes.length}`;
+    phase.classList.toggle("phase-done", done === boxes.length);
+    if (!firstIncomplete && done < boxes.length) firstIncomplete = phase;
+    doneCount += done;
+    taskCount += boxes.length;
+  }
+  if (firstRender && firstIncomplete) firstIncomplete.open = true;
+  document.getElementById("roadmapStatus").textContent = `${doneCount} of ${taskCount} milestones completed`;
+  const progress = document.getElementById("roadmapProgress");
+  progress.max = taskCount;
+  progress.value = doneCount;
+  document.getElementById("resumeChecklist").disabled = !firstIncomplete;
+  document.getElementById("resetChecklist").disabled = doneCount === 0;
+}
 
-  listEl.innerHTML = ROADMAP_PHASES.map((phase) => {
-    const tasksHtml = phase.tasks
-      .map((t) => {
-        totalCount++;
-        const isDone = Boolean(completedTasks[t.id]);
-        if (isDone) doneCount++;
-        return `
-        <label class="task-item ${isDone ? "done" : ""}">
-          <input type="checkbox" data-task="${t.id}" ${isDone ? "checked" : ""} />
-          <span>${t.text}</span>
-        </label>
-      `;
-      })
-      .join("");
+function attachGuideNavigation() {
+  const menu = document.getElementById("guideTools");
+  document.addEventListener("click", event => {
+    if (!menu.contains(event.target)) menu.open = false;
+  });
+  menu.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    }
+  });
+  menu.addEventListener("focusout", event => {
+    if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open = false;
+  });
 
-    return `
-      <div class="phase-card">
-        <span class="phase-date">${phase.phase}</span>
-        <h3>${phase.title}</h3>
-        <div>${tasksHtml}</div>
-        <p class="source-links">${sourceLinks(phase.sources)}</p>
-      </div>
-    `;
-  }).join("");
+  document.getElementById("navShortlist").addEventListener("click", () => showShortlist());
+  document.querySelector(".primary-action").addEventListener("click", () => resetExplorer());
+  document.querySelectorAll("[data-open-programme]").forEach(link => {
+    link.addEventListener("click", () => showProgramme(link.dataset.openProgramme));
+  });
 
-  statusEl.textContent = `${doneCount} of ${totalCount} milestones checked off (saved automatically in your browser)`;
+  // Reveal a linked course even when the previous view had an active filter.
+  function revealLinkedProgramme() {
+    const match = location.hash.match(/^#(?:card|details)-([a-z0-9-]+)$/);
+    if (!match) return;
+    const card = document.getElementById("card-" + match[1]);
+    if (!card) return;
+    showProgramme(match[1]);
+    card.scrollIntoView({ block: "start", behavior: "instant" });
+  }
+  window.addEventListener("hashchange", revealLinkedProgramme);
+  revealLinkedProgramme();
+
+  const navLinks = [...document.querySelectorAll(".nav-links a")];
+  const sections = navLinks.map(link => document.getElementById(link.hash.slice(1)));
+  const header = document.querySelector(".topbar");
+  let updatePending = false;
+  function updateActiveSection() {
+    updatePending = false;
+    const threshold = header.getBoundingClientRect().height + 28;
+    let activeIndex = 0;
+    sections.forEach((section, index) => {
+      if (section.getBoundingClientRect().top <= threshold) activeIndex = index;
+    });
+    navLinks.forEach((link, index) => {
+      if (index === activeIndex) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  }
+  function scheduleUpdate() {
+    if (!updatePending) {
+      updatePending = true;
+      requestAnimationFrame(updateActiveSection);
+    }
+  }
+  window.addEventListener("scroll", scheduleUpdate, { passive: true });
+  window.addEventListener("resize", scheduleUpdate);
+  new ResizeObserver(scheduleUpdate).observe(document.querySelector("main"));
+  updateActiveSection();
 }
 
 function attachEvents() {
@@ -878,7 +1020,7 @@ function attachEvents() {
   // Share / Copy URL
   document.getElementById("shareBtn")?.addEventListener("click", async () => {
     const shareData = {
-      title: "Joy's European Master's Playbook (Autumn 2028)",
+      title: "Joy’s Study Guide · Autumn 2028",
       text: "Tailored Master's roadmap for Public Health & Youth/Wellbeing Interventions across the Nordics, Estonia & Europe.",
       url: window.location.href
     };
@@ -893,8 +1035,8 @@ function attachEvents() {
     try {
       await navigator.clipboard.writeText(window.location.href);
       const button = document.getElementById("shareBtn");
-      button.textContent = "✓ Copied";
-      setTimeout(() => { button.textContent = "↗ Share"; }, 1800);
+      button.textContent = "Link copied";
+      setTimeout(() => { button.textContent = "Share guide"; }, 1800);
     } catch {
       window.prompt("Copy the guide link", window.location.href);
     }
@@ -902,7 +1044,11 @@ function attachEvents() {
 
   document.getElementById("printBtn").addEventListener("click", () => window.print());
   const scholarshipNotes = document.getElementById("scholarshipNotes");
-  document.getElementById("openScholarshipNotes").addEventListener("click", () => { scholarshipNotes.open = true; });
+  document.querySelectorAll("[data-open-scholarship-notes]").forEach(link => {
+    link.addEventListener("click", () => { scholarshipNotes.open = true; });
+  });
+  if (location.hash === "#scholarshipNotes") scholarshipNotes.open = true;
+  if (location.hash.startsWith("#card-")) showProgramme(location.hash.slice(6));
   let notesWereOpen;
   window.addEventListener("beforeprint", () => {
     notesWereOpen = scholarshipNotes.open;
@@ -910,67 +1056,56 @@ function attachEvents() {
   });
   window.addEventListener("afterprint", () => { scholarshipNotes.open = notesWereOpen; });
 
-  // Each filter group has one active button and can be combined with the others.
-  const filters = [
-    ["regionFilters", "region", value => { activeRegion = value; }],
-    ["fundingFilters", "funding", value => { activeFunding = value; }],
-    ["ieltsFilters", "ielts", value => { activeIelts = value; }]
-  ];
-  for (const [groupId, key, setValue] of filters) {
-    const group = document.getElementById(groupId);
-    const buttons = group.querySelectorAll("button");
-    buttons.forEach(button => button.setAttribute("aria-pressed", String(button.classList.contains("active"))));
-    group.addEventListener("click", e => {
-      const selected = e.target.closest("button");
-      if (!selected) return;
-      setValue(selected.dataset[key]);
-      buttons.forEach(button => {
-        button.classList.toggle("active", button === selected);
-        button.setAttribute("aria-pressed", String(button === selected));
-      });
-      renderPrograms();
-    });
-  }
+  const filters = document.getElementById("explorerFilters");
+  filters.addEventListener("submit", event => event.preventDefault());
+  filters.addEventListener("input", renderPrograms);
 
-  // Search input
-  document.getElementById("programSearch")?.addEventListener("input", (e) => {
-    searchQuery = e.target.value;
-    renderPrograms();
+  document.getElementById("clearFilters").addEventListener("click", () => {
+    resetExplorer(document.getElementById("savedFilter").checked);
+    document.getElementById("programSearch").focus();
+  });
+  document.getElementById("emptyReset").addEventListener("click", () => {
+    const keepShortlist = document.getElementById("savedFilter").checked && PROGRAMS.some(p => starredIds.includes(p.id));
+    resetExplorer(keepShortlist);
+    document.getElementById("programSearch").focus();
   });
 
-  // Program card interactions (star & details toggle)
-  document.getElementById("programsGrid")?.addEventListener("click", (e) => {
-    const starBtn = e.target.closest("[data-star]");
-    if (starBtn) {
-      const id = starBtn.dataset.star;
+  document.getElementById("programsGrid").addEventListener("click", event => {
+    const star = event.target.closest("[data-star]");
+    if (star) {
+      const id = star.dataset.star;
       if (starredIds.includes(id)) {
-        starredIds = starredIds.filter((x) => x !== id);
+        starredIds = starredIds.filter(saved => saved !== id);
       } else {
         starredIds.push(id);
       }
       savePreference(STORAGE_KEYS.starred, JSON.stringify(starredIds));
       renderPrograms();
+      if (star.closest("article").hidden) {
+        const next = document.querySelector(".program-card:not([hidden]) [data-star]");
+        (next || document.getElementById("emptyReset")).focus();
+      }
       return;
     }
-
-    const toggleBtn = e.target.closest("[data-toggle]");
-    if (toggleBtn) {
-      const id = toggleBtn.dataset.toggle;
-      const details = document.getElementById(`details-${id}`);
-      if (details) {
-        const isOpen = details.classList.toggle("open");
-        toggleBtn.setAttribute("aria-expanded", String(isOpen));
-        toggleBtn.textContent = isOpen ? "Hide details ▴" : "Entry and funding details ▾";
-      }
-    }
+    const toggle = event.target.closest("[data-toggle]");
+    if (toggle) setProgrammeDetails(toggle.dataset.toggle, toggle.getAttribute("aria-expanded") === "false");
   });
 
-  // Country simulator tabs
-  document.getElementById("countryTabs")?.addEventListener("click", (e) => {
-    const tab = e.target.closest("[data-country]");
-    if (!tab) return;
-    activeCountryId = tab.dataset.country;
+  document.getElementById("primaryCountry").addEventListener("change", event => {
+    activeCountryId = event.target.value;
     renderSimulator();
+  });
+  document.getElementById("secondaryCountry").addEventListener("change", renderSimulator);
+
+  // Include collapsed employer records and all timeline phases in the complete guide.
+  let collapsedForPrint = [];
+  window.addEventListener("beforeprint", () => {
+    collapsedForPrint = [...document.querySelectorAll("details[data-print-open]:not([open])")];
+    collapsedForPrint.forEach(item => { item.open = true; });
+  });
+  window.addEventListener("afterprint", () => {
+    collapsedForPrint.forEach(item => { item.open = false; });
+    collapsedForPrint = [];
   });
 
   // Hours calculator inputs
@@ -1006,10 +1141,35 @@ function attachEvents() {
     renderRoadmap();
   });
 
-  document.getElementById("resetChecklist")?.addEventListener("click", () => {
+  document.getElementById("resumeChecklist").addEventListener("click", () => {
+    const next = document.querySelector("#roadmapList [data-task]:not(:checked)");
+    if (next) {
+      next.closest("details").open = true;
+      next.focus({ preventScroll: true });
+      next.scrollIntoView({ block: "center" });
+    }
+  });
+  const reset = document.getElementById("resetChecklist");
+  const prompt = document.getElementById("resetPrompt");
+  reset.addEventListener("click", () => {
+    prompt.hidden = false;
+    reset.hidden = true;
+    document.getElementById("keepChecklist").focus();
+  });
+  document.getElementById("keepChecklist").addEventListener("click", () => {
+    prompt.hidden = true;
+    reset.hidden = false;
+    reset.focus();
+  });
+  document.getElementById("clearChecklist").addEventListener("click", () => {
     completedTasks = {};
     savePreference(STORAGE_KEYS.tasks, JSON.stringify(completedTasks));
+    prompt.hidden = true;
+    reset.hidden = false;
     renderRoadmap();
+    const firstPhase = document.querySelector("#roadmapList details");
+    firstPhase.open = true;
+    firstPhase.querySelector("summary").focus();
   });
 }
 
@@ -1020,4 +1180,5 @@ document.addEventListener("DOMContentLoaded", () => {
   renderHoursCalc();
   renderRoadmap();
   attachEvents();
+  attachGuideNavigation();
 });
