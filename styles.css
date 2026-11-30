@@ -410,7 +410,7 @@ a:hover {
 /* Program Cards Grid */
 .programs-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
   gap: 1.15rem;
 }
 
@@ -672,7 +672,7 @@ a:hover {
 
 .sim-metrics {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
   gap: 0.9rem;
   margin: 1.25rem 0;
 }
@@ -760,7 +760,20 @@ a:hover {
   margin-bottom: 0.6rem;
 }
 
-.org-inputs input {
+.org-inputs > label,
+.org-row details > label {
+  display: block;
+  min-width: 0;
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+}
+
+.org-row details > label {
+  margin: 0.55rem 0;
+}
+
+.org-inputs input,
+.org-row details > label input {
   width: 100%;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -879,7 +892,7 @@ a:hover {
 
 .timeline-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 1.1rem;
 }
 
@@ -944,6 +957,95 @@ a:hover {
   gap: 1rem;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+section[id], details[id] {
+  scroll-margin-top: 5rem;
+}
+
+.eligibility-notes {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1.1rem;
+  margin-bottom: 1rem;
+  background: var(--surface);
+}
+
+.eligibility-notes summary,
+.org-row summary {
+  color: var(--pine);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.eligibility-notes ul {
+  max-width: 86ch;
+  padding-left: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.eligibility-notes li + li {
+  margin-top: 0.5rem;
+}
+
+.eligibility-notes li,
+.shortlist-note,
+.calc-card p,
+.rules-card p,
+.country-summary {
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+}
+
+.calc-card p, .rules-card p {
+  margin: 0.35rem 0 0.9rem;
+}
+
+.org-row details {
+  margin-top: 0.65rem;
+  font-size: 0.82rem;
+}
+
+.org-row [data-import-note] {
+  font-size: 0.8rem;
+}
+
+.org-inputs input,
+.org-row details > label input {
+  margin-top: 0.18rem;
+}
+
+.card-actions {
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.sim-panel h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.country-summary {
+  margin: 0;
+}
+
+.source-links {
+  font-size: 0.82rem;
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+.source-links a,
+.eligibility-notes a,
+.strategy-card a,
+.shortlist-note a {
+  color: var(--pine);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 /* Responsive adjustments */
 @media (max-width: 880px) {
   .sim-layout,
@@ -967,29 +1069,107 @@ a:hover {
     grid-template-columns: 1fr 1fr;
   }
 
-  .org-inputs input:first-child {
+  .org-inputs > label:first-child {
     grid-column: 1 / -1;
   }
 
+  .topbar {
+    position: static;
+  }
+
+  .topbar-inner {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.45rem 1rem;
+    padding-block: 0.55rem;
+  }
+
+  .nav-actions {
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+
   .nav-links {
-    display: none;
+    order: 1;
+    flex-basis: 100%;
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  .nav-links a {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.3rem;
+  }
+
+  .country-tabs {
+    min-width: 0;
+  }
+
+  .card-stats {
+    grid-template-columns: 1fr;
+  }
+
+  section[id], details[id] {
+    scroll-margin-top: 0.75rem;
   }
 }
 
 @media print {
-  .topbar,
-  .filters-bar,
-  .star-btn,
-  .btn-secondary {
-    display: none !important;
+  @page {
+    margin: 14mm;
   }
 
-  .card-details {
-    display: block !important;
+  html { font-size: 14px; }
+
+  :root, [data-theme="dark"] {
+    --bg: white;
+    --surface: white;
+    --bg-subtle: #f3f3f3;
+    --ink: #17251f;
+    --ink-secondary: #33483c;
+    --ink-muted: #46564b;
+    --accent: #71422e;
+    --pine: #184935;
+    --pine-soft: #edf5f0;
+    --border: #b5c2ba;
   }
 
   body {
-    background: #fff;
-    color: #000;
+    background: white;
+    font-size: 10pt;
+    line-height: 1.35;
   }
+
+  .container { max-width: none; padding: 0; }
+  .section, .hero { padding: 0.75rem 0; }
+  .topbar, .filters-bar, .star-btn, .btn-secondary, .country-tabs,
+  #emptyResults, #retiredShortlist { display: none !important; }
+
+  .programs-grid, .sim-layout, .timeline-list { display: block; }
+
+  .program-card, .program-card[hidden], .sim-panel, .sim-panel[hidden],
+  .phase-card, .card-details { display: block !important; }
+
+  .program-card, .sim-panel, .phase-card {
+    break-inside: avoid;
+    margin-bottom: 0.8rem;
+    padding: 0.75rem;
+    box-shadow: none;
+  }
+
+  .card-stats, .sim-metrics { grid-template-columns: 1fr 1fr; }
+  .card-details { margin-top: 0.4rem; }
+  .card-details p, .card-details ul, .program-desc { margin: 0.25rem 0; }
+  .card-details, .program-desc, .stat-val { font-size: 9pt; }
+  .sim-metrics { gap: 0.5rem; margin: 0.5rem 0; }
+  .metric-box, .card-stats { padding: 0.5rem; }
+  .metric-box .value { font-size: 11pt; }
+  .metric-box .note { font-size: 9pt; }
+  .country-summary, .callout-box { margin: 0.45rem 0; }
+  .hours-grid { display: block; }
+  .org-row, .rules-card, .strategy-card { break-inside: avoid; }
+  .section-header { margin-bottom: 0.75rem; }
+  .source-links { line-height: 1.4; }
+  h2, h3, summary { break-after: avoid; }
 }

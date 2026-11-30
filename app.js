@@ -5,371 +5,355 @@ const STORAGE_KEYS = {
   tasks: "joy_plan_tasks_v1"
 };
 
+const siProgrammeList = {
+  label: "SI programme list, 2027/28 (PDF)",
+  url: "https://si.se/app/uploads/2026/11/tillganglighetsanpassad-eligible-master-programmes-sgp-2027_2028-3.pdf"
+};
+const swedishEnglish = {
+  label: "Swedish admissions for Kenyan graduates",
+  url: "https://www.universityadmissions.se/en/apply-to-masters/provide-application-documents-masters/country-instructions/kenya"
+};
+const helsinkiAwards = {
+  label: "Helsinki tuition and scholarships",
+  url: "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme"
+};
+const helsinkiEnglish = {
+  label: "Helsinki English evidence",
+  url: "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/proving-your-english-language-skills-international-masters-programmes"
+};
+
 const PROGRAMS = [
   {
     id: "ki-mph",
-    country: "Sweden",
-    flag: "🇸🇪",
-    region: "Sweden",
-    uni: "Karolinska Institutet (Stockholm)",
-    title: "MSc in Public Health Sciences — Health Promotion & Prevention",
-    duration: "2 years (120 ECTS)",
-    deadline: "Jan 15, 2028 (SI: Feb 2028)",
-    fundingType: "full-stipend",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: true,
-    tuitionText: "100% SI Stipend OR KI 100% Tuition Waiver",
-    focusTag: "Health Promotion & Youth Prevention",
-    desc: "World top-10 public health university. The Health Promotion & Prevention track trains you to design, implement, and evaluate population and youth mental health interventions.",
+    country: "Sweden", flag: "🇸🇪", region: "Sweden",
+    uni: "Karolinska Institutet · Stockholm",
+    title: "Public Health Sciences · Health Promotion and Prevention",
+    duration: "2 years",
+    deadline: "2028 deadline pending. The 2027 round closes on 15 January 2027.",
+    fundingPaths: ["full-stipend", "waiver"],
+    englishDegree: true, englishText: "Documented Kenyan degree accepted",
+    tuitionText: "SEK 360,000 for two years at the 2027 rate. SI and KI awards are competitive.",
+    focusTag: "Prevention and programme evaluation",
+    desc: "A starting point for Joy’s interest in designing and evaluating youth mental-health interventions. KI accepts a relevant social-science degree and assesses the supporting CV.",
     highlights: [
-      "Eligible for the fully funded Swedish Institute (SI) Scholarship (100% tuition + SEK 12,000/mo + SEK 15,000 travel).",
-      "Also offers KI Global Master's Scholarships (100% tuition waiver on academic merit).",
-      "Completed UoN Bachelor's degree automatically waives IELTS/TOEFL on Universityadmissions.se.",
-      "Unlimited legal student work hours in Stockholm + 1-year post-study job-seeking permit."
+      "The 2027/28 Swedish Institute (SI) list includes this specific track, KI-D1008. Check the 2028/29 list before relying on the stipend.",
+      "Rank KI first to compete for its university tuition scholarship. Prepare the programme’s CV form and evidence of relevant work or research."
     ],
-    url: "https://education.ki.se/programme/4ph17-masters-programme-in-public-health-sciences"
-  },
-  {
-    id: "ju-childhood",
-    country: "Sweden",
-    flag: "🇸🇪",
-    region: "Sweden",
-    uni: "Jönköping University",
-    title: "MSc in Interventions in Childhood",
-    duration: "1 year (60 ECTS)",
-    deadline: "Jan 15, 2028 (SI: Feb 2028)",
-    fundingType: "full-stipend",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: true,
-    tuitionText: "SI Stipend Eligible + JU Merit Waivers",
-    focusTag: "Child, Youth & Family Interventions",
-    desc: "Hosted by the renowned CHILD research group—explicitly built for psychology, counseling, and social welfare graduates working with children and youth needing everyday psychosocial support.",
-    highlights: [
-      "Routinely included on the Swedish Institute (SI) full-scholarship eligible list.",
-      "1-year (60 ECTS) format means only 10 months of living-cost bank proof if using a Jönköping tuition waiver instead of SI.",
-      "IELTS/TOEFL waived with completed Kenyan Bachelor's certificate."
-    ],
-    url: "https://ju.se/en/study-at-ju/our-programmes/master-programmes/interventions-in-childhood.html"
+    url: "https://education.ki.se/bachelors-masters-studies/programmes-and-courses/masters-programme-in-public-health-sciences",
+    sources: [siProgrammeList, { label: "KI scholarship", url: "https://education.ki.se/bachelors-masters-studies/scholarships/the-ki-global-masters-scholarships-for-fee-paying-students" }, swedishEnglish]
   },
   {
     id: "su-mph",
-    country: "Sweden",
-    flag: "🇸🇪",
-    region: "Sweden",
+    country: "Sweden", flag: "🇸🇪", region: "Sweden",
     uni: "Stockholm University",
-    title: "MSc in Public Health Sciences: Societal & Individual Perspectives",
-    duration: "2 years (120 ECTS)",
-    deadline: "Jan 15, 2028 (SI: Feb 2028)",
-    fundingType: "full-stipend",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: true,
-    tuitionText: "100% SI Stipend + SU Tuition Waivers",
-    focusTag: "Youth Life-Course & Health Equity",
-    desc: "Led by Stockholm's renowned CHESS health-equity environment, examining how psychological and social conditions from childhood through young adulthood shape mental and physical health.",
+    title: "Public Health Sciences · Societal and Individual Perspectives",
+    duration: "2 years",
+    deadline: "2028 deadline pending. Check the first international round.",
+    fundingPaths: ["full-stipend", "waiver"],
+    englishDegree: true, englishText: "Documented Kenyan degree accepted",
+    tuitionText: "SI stipend route in 2027/28. Stockholm’s separate scholarship covers tuition.",
+    focusTag: "Health equity and social conditions",
+    desc: "Study how social conditions and individual experiences shape health across the life course. A psychology background can inform a research project on young people’s wellbeing.",
     highlights: [
-      "Eligible for both the full SI Scholarship and Stockholm University's 100% merit tuition waiver.",
-      "Based in Stockholm—Sweden's strongest English-speaking part-time job market.",
-      "One SEK 900 fee on Universityadmissions.se covers up to 4 ranked Swedish choices."
+      "The programme asks for a degree equivalent to 180 credits, English evidence and Stockholm’s own CV form.",
+      "Course SU-71010 appears on the 2027/28 SI list. Stockholm gives first-choice applicants priority for its university award. Verify both calls for 2028."
     ],
-    url: "https://www.su.se/english/search-courses-and-programmes/spfol-1.411555"
+    url: "https://www.su.se/english/education/course-catalogue/ph/phsan",
+    sources: [siProgrammeList, { label: "Stockholm scholarships", url: "https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships/scholarships" }, swedishEnglish]
   },
   {
-    id: "umea-gu-mph",
-    country: "Sweden",
-    flag: "🇸🇪",
-    region: "Sweden",
-    uni: "Umeå University / Univ. of Gothenburg",
-    title: "MSc in Public Health (Umeå) / Public Health Science (Gothenburg)",
-    duration: "2 years (120 ECTS)",
-    deadline: "Jan 15, 2028 (SI: Feb 2028)",
-    fundingType: "full-stipend",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: true,
-    tuitionText: "SI Stipend + Axel Adler / Umeå Waivers",
-    focusTag: "Global Mental Health & Health Equality",
-    desc: "Use your 4th Swedish application slot on either Umeå (a major hub for global mental health & youth epidemiology with high SI placement) or Gothenburg (big-city job market + Axel Adler 100% tuition waivers).",
+    id: "emjm-europubhealth",
+    country: "European consortium", flag: "🇪🇺", region: "Wider Europe",
+    uni: "Europubhealth+ university consortium",
+    title: "Europubhealth+ · European Master in Public Health",
+    duration: "2 years",
+    deadline: "2028 dates pending. The 2027 scholarship deadline is 8 January 2027.",
+    fundingPaths: ["full-stipend", "waiver"],
+    englishDegree: false, englishText: "Dublin and Sheffield require test evidence for Joy",
+    tuitionText: "€18,000 for two years at the published non-European rate. Erasmus Mundus awards cover participation costs and a living allowance.",
+    focusTag: "Public health across countries",
+    desc: "Open to graduates of any discipline. Joy can choose a first-year host and a second-year specialisation that fits her interests and language skills.",
     highlights: [
-      "Both programs are taught 100% in English (unlike Uppsala's MPH, which requires Swedish).",
-      "Strong African research partnerships and welcoming international student cohorts.",
-      "IELTS/TOEFL waived with completed UoN degree."
+      "For Dublin or Sheffield under the 2027 rules, prepare an accepted test. IELTS Academic requires 6.5 overall and at least 6.0 in each component.",
+      "The consortium lists awards of up to €1,400 per month and a separate partial fee waiver for some self-funded students. Check the 2028 funding call."
     ],
-    url: "https://www.universityadmissions.se"
+    url: "https://www.europubhealth.org/admission-requirements/",
+    sources: [
+      { label: "Application dates", url: "https://www.europubhealth.org/application-procedure/" },
+      { label: "Scholarships and waivers", url: "https://www.europubhealth.org/funding-opportunities/" },
+      { label: "Participation costs", url: "https://www.europubhealth.org/funding-opportunities/participation-costs/" }
+    ]
   },
   {
     id: "ntnu-childhood",
-    country: "Norway",
-    flag: "🇳🇴",
-    region: "Norway",
-    uni: "NTNU (Trondheim)",
-    title: "MPhil in Childhood Studies",
-    duration: "2 years (120 ECTS)",
-    deadline: "Dec 1, 2027",
-    fundingType: "low-tuition",
-    waiverAvailable: false,
-    lowTuition: true,
-    ieltsWaived: false,
-    tuitionText: "~€2,300 / yr (NOK 26,445–27,375)",
-    focusTag: "Hidden Low-Tuition Youth Gem",
-    desc: "While most Norwegian degrees charge non-EU students €16k–€25k/yr, NTNU places Childhood Studies in a special low-fee category (~€2,300/yr)—cheaper than Estonia—focusing on children's and youth wellbeing, rights, and welfare.",
+    country: "Norway", flag: "🇳🇴", region: "Norway",
+    uni: "NTNU · Trondheim",
+    title: "Childhood Studies",
+    duration: "2 years",
+    deadline: "Check the non-EU application round in autumn 2027 and its deadline for financial evidence.",
+    fundingPaths: ["low-tuition"],
+    englishDegree: true, englishText: "English-taught Kenyan bachelor’s accepted",
+    tuitionText: "NOK 27,375 per year in 2027/28. Living funds and first-week expenses are additional.",
+    focusTag: "Children’s lives, rights and welfare",
+    desc: "An interdisciplinary social-science programme for studying childhood and policy. Compare its research focus with Joy’s interest in interventions.",
     highlights: [
-      "Ultra-low annual tuition (~NOK 26,445–27,375 / ~€2,300 per year).",
-      "Non-EU admits transfer ~NOK 170,368 (~€14,500) living deposit to NTNU for the visa, which is refunded straight into your own Norwegian bank account upon arrival.",
-      "Legal right to work 20 hrs/week during term (full-time in holidays) at Norwegian wages (~€17–€20/hr).",
-      "Early deadline: apply between Oct and Dec 1, 2027!"
+      "The usual academic minimum is a Norwegian C equivalent in a social-science degree. Applicants from other disciplines need at least 80 ECTS in social sciences.",
+      "NTNU asks for proof of living funds at application. Living proof of NOK 170,368 plus the published tuition gives a planning figure of NOK 197,743 before travel. The two figures come from different cycles."
     ],
-    url: "https://www.ntnu.edu/studies/mpchild"
+    url: "https://www.ntnu.edu/studies/mpchild/admission",
+    sources: [
+      { label: "NTNU tuition", url: "https://www.ntnu.edu/studies/tuition-fee" },
+      { label: "Proof of funds", url: "https://www.ntnu.edu/studies/financingandscholarships/is_self_financing" },
+      { label: "NTNU English evidence", url: "https://www.ntnu.edu/studies/langcourses/languagerequirements" }
+    ]
+  },
+  {
+    id: "ju-childhood",
+    country: "Sweden", flag: "🇸🇪", region: "Sweden",
+    uni: "Jönköping University",
+    title: "Interventions in Childhood",
+    duration: "1 year",
+    deadline: "Confirmed central application window · 18 October 2027 to 17 January 2028.",
+    fundingPaths: ["waiver"],
+    englishDegree: true, englishText: "Documented Kenyan degree accepted",
+    tuitionText: "SEK 120,000 total. A 10–30% award at the 2027/28 rate leaves SEK 84,000–108,000.",
+    focusTag: "Child and family interventions",
+    desc: "A close academic match for work with children and families. Check the 90 relevant credits and the independently written research requirement against Joy’s transcript.",
+    highlights: [
+      "Jönköping publishes the autumn 2028 central application dates. Its direct application route follows a different calendar.",
+      "The university’s 2027/28 award requires first choice through central admissions or a direct application. The 2027/28 SI list excludes this course."
+    ],
+    url: "https://ju.se/en/education/our-programmes/masters-programmes/interventions-in-childhood-one-year-hac14",
+    sources: [
+      { label: "Jönköping tuition scholarships", url: "https://ju.se/en/education/how-to-apply/scholarships-and-funding/scholarships-from-jonkoping-university" },
+      siProgrammeList, swedishEnglish
+    ]
+  },
+  {
+    id: "umea-mph",
+    country: "Sweden", flag: "🇸🇪", region: "Sweden",
+    uni: "Umeå University",
+    title: "Public Health",
+    duration: "2 years",
+    deadline: "2028 deadline pending. The 2027 round closes on 15 January 2027.",
+    fundingPaths: ["full-stipend", "waiver"],
+    englishDegree: true, englishText: "Documented Kenyan degree accepted",
+    tuitionText: "SEK 320,200 for two years at the 2027 rate. Competitive SI or university funding.",
+    focusTag: "Global health and health systems",
+    desc: "Relevant social or behavioural science degrees can qualify. The curriculum combines health promotion, global health and health-systems analysis.",
+    highlights: [
+      "UMU-M3000, the two-year programme, appears on SI’s 2027/28 list. Check the course code again for 2028/29.",
+      "Umeå’s university scholarship requires first priority in the Swedish ranking."
+    ],
+    url: "https://www.umu.se/en/education/programmes/masters-programme-in-public-health/",
+    sources: [siProgrammeList, { label: "Umeå scholarships", url: "https://www.umu.se/en/education/application-and-admission/scholarships/" }, swedishEnglish]
+  },
+  {
+    id: "gu-mph",
+    country: "Sweden", flag: "🇸🇪", region: "Sweden",
+    uni: "University of Gothenburg",
+    title: "Public Health Science",
+    duration: "2 years",
+    deadline: "2028 deadline pending. The 2027 round closes on 15 January 2027.",
+    fundingPaths: ["full-stipend", "waiver"],
+    englishDegree: true, englishText: "Documented Kenyan degree accepted",
+    tuitionText: "SEK 324,000 for two years at the 2027 rate. Axel Adler and SI are separate awards.",
+    focusTag: "Health promotion and public-health research",
+    desc: "The published entry criteria include a social-science bachelor’s degree. Complete the department’s specific CV form for selection.",
+    highlights: [
+      "The 2027/28 SI list includes Public Health Science under code GU-03001. Confirm the new list when the target call opens.",
+      "Rank Gothenburg first if applying for its Axel Adler tuition award. A lower-ranked choice cannot receive that award under the published rules."
+    ],
+    url: "https://www.gu.se/en/study-gothenburg/masters-programme-in-public-health-science-m2php",
+    sources: [siProgrammeList, { label: "Axel Adler award", url: "https://www.gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship" }, swedishEnglish]
   },
   {
     id: "ucph-gh",
-    country: "Denmark",
-    flag: "🇩🇰",
-    region: "Denmark",
-    uni: "University of Copenhagen (UCPH)",
-    title: "MSc in Global Health",
-    duration: "2 years (120 ECTS)",
-    deadline: "Jan 15, 2028",
-    fundingType: "waiver",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: false,
-    tuitionText: "Danish Gov Tuition Waiver + Stipend",
-    focusTag: "Global Mental Health & Systems",
-    desc: "Flagship interdisciplinary program in Denmark's capital covering global mental health, disease prevention, and health equity, backed by a booming English-friendly student job market.",
+    country: "Denmark", flag: "🇩🇰", region: "Denmark",
+    uni: "University of Copenhagen",
+    title: "Global Health",
+    duration: "2 years in the current catalogue",
+    deadline: "2028 application dates pending. Check the non-EU round and the 2028 degree structure.",
+    fundingPaths: ["full-stipend", "waiver"],
+    englishDegree: false, englishText: "Check the English B evidence rules",
+    tuitionText: "Danish Government awards can cover tuition and living costs. Programme participation is decided annually.",
+    focusTag: "Global health systems and fieldwork",
+    desc: "Psychology is a relevant background. Joy needs transcript and syllabus evidence of at least 5 ECTS each in qualitative and quantitative methods.",
     highlights: [
-      "Automatic consideration (no extra application) for Danish Government Scholarships covering 100% tuition and, for top admits, a monthly living stipend.",
-      "Work up to 20 hrs/week (full-time June–Aug) in Copenhagen at ~€18–€22/hr.",
-      "Includes a 3-year post-study job-seeking visa in Denmark after graduation."
+      "Qualified applicants receive automatic consideration where a scholarship is allocated. Confirm Global Health has funded places for Joy’s intake.",
+      "The compulsory overseas component adds student-paid travel, insurance, food, vaccinations and lodging."
     ],
-    url: "https://studies.ku.dk/masters/global-health/"
+    url: "https://www.ku.dk/studies/masters/global-health",
+    sources: [
+      { label: "UCPH scholarships", url: "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students" },
+      { label: "UCPH English evidence", url: "https://www.ku.dk/studies/admission/masters/language-requirements" }
+    ]
   },
   {
-    id: "ruc-social",
-    country: "Denmark",
-    flag: "🇩🇰",
-    region: "Denmark",
-    uni: "Roskilde University (Greater Copenhagen)",
-    title: "MA in Social Entrepreneurship and Management",
-    duration: "2 years (120 ECTS)",
-    deadline: "Jan 15, 2028",
-    fundingType: "full-stipend",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: false,
-    tuitionText: "State Waiver + DKK 7,800/mo (~€1,045)",
-    focusTag: "Youth Welfare & Social Innovation",
-    desc: "Project-driven Master's 25 minutes from central Copenhagen where you can center your coursework and thesis on youth mental health services, social inclusion, and welfare innovation.",
+    id: "lmu-epi",
+    country: "Germany", flag: "🇩🇪", region: "Wider Europe",
+    uni: "LMU Munich",
+    title: "Epidemiology",
+    duration: "2 years",
+    deadline: "LMU lists 1 February to 15 May annually. Verify the autumn 2028 application notice.",
+    fundingPaths: ["low-tuition"],
+    englishDegree: false, englishText: "GRE route from Kenya · no separate IELTS score",
+    tuitionText: "No programme tuition at the published rate. Add the student-services fee and Munich living costs.",
+    focusTag: "Epidemiology and biostatistics",
+    desc: "An English-taught quantitative route that explicitly accepts psychology graduates. Compare its research methods focus with Joy’s interest in hands-on youth programmes.",
     highlights: [
-      "Roskilde's Danish State Scholarship awards a 100% tuition waiver PLUS ~DKK 7,800/month (~€1,045/mo) living stipend for up to 22 months.",
-      "Requires uploading a dedicated scholarship motivation letter & CV inside the admission portal.",
-      "Grants access to Copenhagen's English-speaking job market + 3-year post-study visa."
+      "LMU ordinarily requires a degree grade equivalent to 2.5 or better in Germany and good mathematics and statistics skills.",
+      "Applicants living in Kenya need the GRE General Test, with at least one section at or above the 75th percentile. LMU assesses English through the test."
     ],
-    url: "https://ruc.dk/en/master/social-entrepreneurship-and-management"
+    url: "https://www.med.lmu.de/en/study/masters-of-science/epidemiology/how-to-apply/",
+    sources: [{ label: "LMU programme and fees", url: "https://www.med.lmu.de/en/study/masters-of-science/epidemiology/our-programme/" }]
   },
   {
-    id: "helsinki-cos",
-    country: "Finland",
-    flag: "🇫🇮",
-    region: "Finland",
+    id: "helsinki-social-psych",
+    country: "Finland", flag: "🇫🇮", region: "Finland",
     uni: "University of Helsinki",
-    title: "MSocSc in Contemporary Societies (Social Psychology) / Changing Education",
-    duration: "2 years (120 ECTS)",
-    deadline: "Mid-Jan 2028",
-    fundingType: "waiver",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: true,
-    tuitionText: "50% & 100% Merit Tuition Waivers",
-    focusTag: "Social Psychology & Youth Education",
-    desc: "Finland's #1 university—and one of the few Finnish institutions still offering 100% first-year tuition waivers—located in the only Finnish city with a sizeable English-speaking student job pool.",
+    title: "Contemporary Societies · Social Psychology",
+    duration: "2 years",
+    deadline: "2028 application dates pending. Check Helsinki’s international master’s round.",
+    fundingPaths: ["waiver"],
+    englishDegree: true, englishText: "English-taught Kenyan degree accepted",
+    tuitionText: "€13,000 per year at the published rate. Most university waivers cover 50%.",
+    focusTag: "Social psychology and research",
+    desc: "A research track for studying how social relationships and institutions influence wellbeing. Check the amount of social psychology on Joy’s transcript.",
     highlights: [
-      "Still offers 100% (and 50%) tuition waivers applied for directly on Studyinfo.fi.",
-      "Kenyan Bachelor's degree + UoN Medium of Instruction (MOI) letter waives IELTS/TOEFL.",
-      "Work up to 30 hrs/week + 2-year post-study residence permit in Finland."
+      "The 2027 criteria require at least 35 relevant credits and 15 credits in empirical research methods.",
+      "Helsinki’s awards are competitive. Some programmes offer only 50%, and renewal for the second year requires sufficient progress."
     ],
-    url: "https://www.helsinki.fi/en/degree-programmes"
+    url: "https://www.helsinki.fi/en/degree-programmes/contemporary-societies-masters-programme/admissions",
+    sources: [{ label: "2027 course-credit requirements", url: "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094042/valintaperuste" }, helsinkiAwards, helsinkiEnglish]
+  },
+  {
+    id: "helsinki-changing-education",
+    country: "Finland", flag: "🇫🇮", region: "Finland",
+    uni: "University of Helsinki",
+    title: "Changing Education",
+    duration: "2 years",
+    deadline: "2028 application dates pending. Check Helsinki’s international master’s round.",
+    fundingPaths: ["waiver"],
+    englishDegree: true, englishText: "English-taught Kenyan degree accepted",
+    tuitionText: "€18,000 per year at the published rate. Check the waiver available for this programme.",
+    focusTag: "Education and inequality",
+    desc: "A route into research on learning and education. Joy should identify education-related coursework and gather its course descriptions.",
+    highlights: [
+      "The 2027 criteria require 10 credits in education or related subjects and 5 credits in research methods.",
+      "Calculate the remaining tuition for each waiver level and add the first year’s living costs."
+    ],
+    url: "https://www.helsinki.fi/en/degree-programmes/changing-education-masters-programme",
+    sources: [{ label: "2027 course-credit requirements", url: "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094016/valintaperuste" }, helsinkiAwards, helsinkiEnglish]
   },
   {
     id: "turku-mpmh",
-    country: "Finland",
-    flag: "🇫🇮",
-    region: "Finland",
+    country: "Finland", flag: "🇫🇮", region: "Finland",
     uni: "University of Turku",
-    title: "MSc in Public Mental Health (MPMH)",
-    duration: "2 years (120 ECTS)",
-    deadline: "Jan 2028 (Studyinfo.fi)",
-    fundingType: "waiver",
-    waiverAvailable: false,
-    lowTuition: false,
-    ieltsWaived: true,
-    tuitionText: "€10k Yr 1 (Early Bird) / €6k Yr 2",
-    focusTag: "10/10 Youth Mental Health Curriculum",
-    desc: "Hosted by the INVEST Research Flagship—arguably the closest curriculum match in Northern Europe, focusing specifically on preventive & digital mental health interventions for children, adolescents, and families.",
+    title: "Public Mental Health",
+    duration: "2 years",
+    deadline: "2028 dates pending. Check the programme’s Studyinfo entry.",
+    fundingPaths: ["waiver"],
+    englishDegree: true, englishText: "English-taught Kenyan degree accepted with evidence",
+    tuitionText: "€12,000 a year at the published rate. Conditional discounts can reduce this to €10,000 then €6,000.",
+    focusTag: "Child and youth mental-health prevention",
+    desc: "A direct subject match for Joy. The programme studies mental health at population level, with research on prevention and digital interventions.",
     highlights: [
-      "Unmatched specialization in child/youth preventive mental health & epidemiology.",
-      "Caveat: Turku dropped 100% Year-1 waivers (€12k base fee minus €2k Early Bird = €10k Yr 1; 50% waiver in Yr 2 = €6k), so keep as an option if co-funded or externally sponsored."
+      "The first-year discount requires timely acceptance and payment. The second-year award requires an application and 55 credits, including the specified Finnish-language credits or accepted equivalent.",
+      "At €10,000 discounted tuition plus €9,600 living funds, the first-year planning total is €19,600 before travel."
     ],
-    url: "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-public-mental-health"
+    url: "https://www.utu.fi/en/study-at-utu/masters-degree-programme-in-public-mental-health",
+    sources: [
+      { label: "Turku discount rules", url: "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees" },
+      { label: "Turku English evidence", url: "https://www.utu.fi/en/study-at-utu/language-requirements-for-masters-degree-programmes" },
+      { label: "Finnish living funds", url: "https://migri.fi/en/income-requirement-for-students" }
+    ]
   },
   {
-    id: "tlu-wellbeing",
-    country: "Estonia",
-    flag: "🇪🇪",
-    region: "Estonia",
-    uni: "Tallinn University (TLU)",
-    title: "MA in Well-Being and Health Behaviour",
-    duration: "2 years (120 ECTS)",
-    deadline: "March 1, 2028",
-    fundingType: "low-tuition",
-    waiverAvailable: false,
-    lowTuition: true,
-    ieltsWaived: false,
-    tuitionText: "€3,000 / year (€1,500 / semester)",
-    focusTag: "Best Self-Fund + Unlimited Work Anchor",
-    desc: "Led by Personality Psychology Assoc. Prof. Aleksander Pulver. Teaches scientific measurement of wellbeing, disease prevention, and health-behavior interventions across schools, communities, and workplaces.",
+    id: "tampere-pgh",
+    country: "Finland", flag: "🇫🇮", region: "Finland",
+    uni: "Tampere University",
+    title: "Public and Global Health",
+    duration: "2 years",
+    deadline: "2028 dates pending. For 2027 entry, applications run from 14 December 2026 to 7 January 2027.",
+    fundingPaths: ["waiver"],
+    englishDegree: true, englishText: "English-taught Kenyan degree accepted with evidence",
+    tuitionText: "€12,000 per year in the 2027 catalogue. Check the new scholarship call and plan for any remaining fees.",
+    focusTag: "Health policy and population health",
+    desc: "Study health systems, research and responses to public-health challenges, with scope for an internship. Check the degree-specific eligibility criteria on Studyinfo.",
     highlights: [
-      "Low tuition (€1,500/semester) + campus dorms at €185–€260/month (dormitorium.ee).",
-      "Zero weekly cap on working hours in Tallinn's English-speaking tech/fintech operations hub (Wise, Bolt, Veriff, support/KYC).",
-      "New Embassy of Estonia in Nairobi (Westlands) streamlines consular support; requires IELTS ≥6.0/6.5."
+      "The programme uses a separate application round. Set a reminder before December in the year of application.",
+      "Document the degree’s language of instruction on the transcript, certificate or a statement from UoN. Check the target-year exemption conditions."
     ],
-    url: "https://www.tlu.ee/en/lti/admissions/well-being-and-health-behaviour"
+    url: "https://www.tuni.fi/en/tau/masters-programmes/public-and-global-health",
+    sources: [
+      { label: "Tampere admissions and scholarships", url: "https://www.tuni.fi/en/tau/masters-programmes/applying" },
+      { label: "Tampere English evidence", url: "https://www.tuni.fi/en/tau/masters-programmes/language-requirements" },
+      { label: "Tampere accepted countries", url: "https://masterschool.28digital.eu/admissions/university-specific-language-tests-and-exemptions" }
+    ]
+  },
+  {
+    id: "jyu-psyact",
+    country: "Finland", flag: "🇫🇮", region: "Finland",
+    uni: "University of Jyväskylä",
+    title: "Psychology of Physical Activity, Health and Wellbeing",
+    duration: "2 years",
+    deadline: "2028 round pending. The 2027 programme uses a January application.",
+    fundingPaths: ["waiver"],
+    englishDegree: true, englishText: "English-taught Kenyan degree accepted with evidence",
+    tuitionText: "€10,000 per year in the 2027 call. Discounts could leave €8,500 in the first year and €7,000 in the second.",
+    focusTag: "Exercise psychology and wellbeing",
+    desc: "Study the psychology of physical activity and its relationship with wellbeing. The published admissions criteria include psychology as a relevant field.",
+    highlights: [
+      "For 2027 entry the first-year discount requires accepting within 14 days and paying by the deadline.",
+      "The €3,000 second-year award requires at least 55 ECTS in the first academic year."
+    ],
+    url: "https://www.jyu.fi/en/study-with-us/masters-degree-programmes/masters-degree-programme-in-psychology-of-physical-activity-health-and-well-being",
+    sources: [
+      { label: "2027 entry and fees", url: "https://www.jyu.fi/en/study-with-us/psychology-of-physical-activity-health-and-wellbeing-master-of-sport-sciences-2-yrs-autumn-2027" },
+      { label: "Jyväskylä English evidence", url: "https://www.jyu.fi/en/masters-applicants-how-to-prove-your-english-skills-1" }
+    ]
   },
   {
     id: "tlu-sema",
-    country: "Estonia",
-    flag: "🇪🇪",
-    region: "Estonia",
-    uni: "Tallinn University (TLU)",
-    title: "MA in Social Entrepreneurship",
-    duration: "2 years (120 ECTS)",
-    deadline: "Feb 1, 2028 (100% Waiver) / Mar 1",
-    fundingType: "waiver",
-    waiverAvailable: true,
-    lowTuition: true,
-    ieltsWaived: false,
-    tuitionText: "100% Waiver (Top 2 Feb 1) or €4,600/yr",
-    focusTag: "Build a Youth Mental Health Venture",
-    desc: "Practical, incubator-style Master's where you develop a real-world youth mental health or community wellbeing enterprise throughout your studies.",
+    country: "Estonia", flag: "🇪🇪", region: "Estonia",
+    uni: "Tallinn University",
+    title: "Social Entrepreneurship",
+    duration: "2 years",
+    deadline: "2028 dates pending. The 2027/28 school waiver deadline is 1 February 2027.",
+    fundingPaths: ["waiver"],
+    englishDegree: false, englishText: "English test evidence required for a UoN degree",
+    tuitionText: "€2,500 per semester (€5,000 per year) at the published rate. Two first-year awards are shared across the school.",
+    focusTag: "Designing a social enterprise",
+    desc: "An option for building a youth or community wellbeing venture. Compare its business and project curriculum with a research-oriented public health degree.",
     highlights: [
-      "Apply by February 1, 2028 to compete for SOGOLAS's two 100% tuition fee waivers.",
-      "Same Tallinn perks: €185–€260/mo dorms, unlimited student work hours, and 9-month post-study stay."
+      "The published school awards cover one academic year. A new ranking determines second-year awards.",
+      "Tallinn normally requests first-semester tuition before the final admission letter. Budget separately for living costs and the study visa appointment."
     ],
-    url: "https://www.tlu.ee/en/yti/admissions/social-entrepreneurship"
+    url: "https://www.tlu.ee/en/yti/social-entrepreneurship",
+    sources: [
+      { label: "Tallinn English evidence", url: "https://www.tlu.ee/en/proof-english-proficiency" },
+      { label: "Admission and fee timing", url: "https://www.tlu.ee/en/faq" }
+    ]
   },
   {
-    id: "emjm-flourish",
-    country: "EU Consortium",
-    flag: "🇪🇺",
-    region: "Wider Europe",
-    uni: "Erasmus Mundus (Malta, Crete, Lisbon, Romania)",
-    title: "EMJM FLOURISH — Resilience in Educational Contexts",
-    duration: "2 years (120 ECTS)",
-    deadline: "Dec 2027 (Check Oct opening)",
-    fundingType: "full-stipend",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: false,
-    tuitionText: "€1,400/mo Stipend + 100% Tuition",
-    focusTag: "100% Youth Mental Health & Resilience",
-    desc: "A dream Erasmus Mundus degree dedicated entirely to child and youth mental health, socio-emotional wellbeing, school psychology climates, and resilience interventions for vulnerable youth.",
+    id: "emjm-spot",
+    country: "European consortium", flag: "🇪🇺", region: "Wider Europe",
+    uni: "SPOT university consortium",
+    title: "Social Psychology of Transformation",
+    duration: "2 years",
+    deadline: "2028 dates pending. The 2027 scholarship round closes on 31 January 2027.",
+    fundingPaths: ["full-stipend"],
+    englishDegree: true, englishText: "University letter confirming the whole degree was in English",
+    tuitionText: "The 2027/28 competitive Erasmus Mundus award covers participation fees and pays up to €1,400 per month.",
+    focusTag: "Social psychology and social change",
+    desc: "A psychology-specific option for studying social change across countries. Check the degree title and psychology credits before ordering credential recognition.",
     highlights: [
-      "Full EU scholarship: €1,400/month living stipend for 24 months, 100% tuition coverage, visa & travel.",
-      "Explicitly favors psychology/counseling graduates with practical experience supporting youth.",
-      "Verify active EU scholarship call when applications open in October 2027."
+      "The published call requires a recognised psychology bachelor’s degree, at least 100 ECTS in psychology and a recognition certificate.",
+      "SPOT accepts C1 English test evidence or an official letter confirming the entire degree was taught in English. Verify the 2028 scholarship call."
     ],
-    url: "https://flourishproject.mt/"
-  },
-  {
-    id: "emjm-spot-euro",
-    country: "EU Consortium",
-    flag: "🇪🇺",
-    region: "Wider Europe",
-    uni: "Erasmus Mundus: Europubhealth+ & SPOT (incl. Tallinn)",
-    title: "Europubhealth+ (Public Health) & SPOT (Social Psychology)",
-    duration: "2 years (120 ECTS)",
-    deadline: "Early–Late Jan 2028",
-    fundingType: "full-stipend",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: true,
-    tuitionText: "€1,400/mo Stipend + 100% Tuition",
-    focusTag: "Flagship EU Full-Ride Consortia",
-    desc: "Two powerhouse Erasmus Mundus options: Europubhealth+ (Europe's premier public health consortium) and SPOT (Social Psychology of Transformation, which includes Tallinn University & Berlin).",
-    highlights: [
-      "€1,400/month stipend + full tuition + insurance.",
-      "SPOT accepts a UoN Medium of Instruction (MOI) letter for C1 English, and requires ≥100 ECTS in psychology + a uni-assist / ZAB evaluation (order in Oct 2027)."
-    ],
-    url: "https://www.europubhealth.org/"
-  },
-  {
-    id: "ireland-fellows",
-    country: "Ireland",
-    flag: "🇮🇪",
-    region: "Wider Europe",
-    uni: "Trinity College Dublin / UCD / Univ. of Galway",
-    title: "Ireland Fellows Programme – Africa (MPH / Health Promotion)",
-    duration: "1 year (Full-time)",
-    deadline: "Stage 1: June – July 2027!",
-    fundingType: "full-stipend",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: false,
-    tuitionText: "100% Tuition + Flights + Stipend + Housing",
-    focusTag: "Earliest Full-Ride Window (Summer '27)",
-    desc: "Official Irish Aid fellowship open to Kenyan early-career professionals covering 1-year Master's in Public Health, Global Health, or Health Promotion in an English-speaking EU country.",
-    highlights: [
-      "EARLIEST DEADLINE: Stage 1 opens June–July 2027 for September 2028 entry!",
-      "Covers 100% fees, flights, accommodation, monthly living allowance, and insurance.",
-      "Leverages your 2–3 years of cumulative work/NGO experience."
-    ],
-    url: "https://www.ireland.ie/en/irish-aid/fellowships/ireland-fellows-programme-africa/"
-  },
-  {
-    id: "uk-chevening",
-    country: "United Kingdom",
-    flag: "🇬🇧",
-    region: "Wider Europe",
-    uni: "King's College London / UCL / LSHTM",
-    title: "Chevening Scholarship — Global or Child & Adolescent Mental Health",
-    duration: "1 year (Full-time)",
-    deadline: "Aug – Nov 2027",
-    fundingType: "full-stipend",
-    waiverAvailable: true,
-    lowTuition: false,
-    ieltsWaived: true,
-    tuitionText: "100% Tuition + ~£1,370–£1,690/mo + Flights",
-    focusTag: "Unlocked by Your 3,000 Hours!",
-    desc: "Because you will have 3,000+ work/NGO/internship hours for Sweden's SI, you automatically beat Chevening's 2,800-hour threshold—unlocking world-#1 youth mental health degrees in London.",
-    highlights: [
-      "Chevening uses the exact same counting philosophy (full-time, part-time, voluntary/NGO, and internships count toward 2,800 hours).",
-      "Fully covers tuition, flights, visa, and a generous London/UK monthly stipend."
-    ],
-    url: "https://www.chevening.org/scholarship/kenya/"
-  },
-  {
-    id: "de-be-public",
-    country: "Germany & Belgium",
-    flag: "🇩🇪",
-    region: "Wider Europe",
-    uni: "Bielefeld / Charité Berlin (DE) & Ghent / KU Leuven (BE)",
-    title: "€0-Tuition German Public MPHs & Belgium VLIR-UOS Full Scholarships",
-    duration: "2 years (120 ECTS)",
-    deadline: "Aug 2027 – Mar 2028",
-    fundingType: "low-tuition",
-    waiverAvailable: true,
-    lowTuition: true,
-    ieltsWaived: false,
-    tuitionText: "€0 Tuition (Germany) / Full VLIR-UOS (Belgium)",
-    focusTag: "Zero-Tuition + Full Scholarship Pair",
-    desc: "In Germany, public MPH/International Health degrees outside Baden-Württemberg charge €0 tuition (~€300 semester ticket). In Belgium, Kenya is an official VLIR-UOS priority country for full ICP Connect scholarships.",
-    highlights: [
-      "Belgium VLIR-UOS (deadline ~Feb 2028): 100% tuition + ~€1,400/mo stipend + flights for Kenyan admits.",
-      "Germany Public Unis: €0 tuition, €11,904 blocked account (paid back monthly to you), 140 full / 280 half work days/yr, 18-month post-study visa + DAAD EPOS full scholarships."
-    ],
-    url: "https://www.vliruos.be/get-funded/study-scholarships"
+    url: "https://spot-psychology.eu/apply",
+    sources: [{ label: "SPOT admissions FAQ", url: "https://spot-psychology.eu/spot/applications/faq" }, { label: "SPOT scholarships", url: "https://spot-psychology.eu/spot/finance/scholarships" }]
   }
 ];
 
@@ -377,147 +361,244 @@ const COUNTRIES = [
   {
     id: "sweden",
     name: "🇸🇪 Sweden",
-    sub: "SI Full Stipend OR 100% Waiver",
-    headline: "Sweden: Dual Track — Full Stipend + Merit Tuition Waivers",
-    summary: "Your #1 Nordic target. With a completed UoN degree (auto-waiving IELTS) and 3,000+ hours, you get two shots: the 100% funded SI Scholarship AND 100% university tuition waivers.",
+    sub: "Scholarship ranking and living funds",
+    headline: "Sweden · Budget for the award you receive",
+    summary: "A Swedish Institute (SI) scholarship can cover tuition and living costs. A university tuition award leaves rent and daily expenses to you. Several universities require first place in your ranking for their own award.",
     metrics: [
-      { label: "Tuition Out-of-Pocket", value: "€0 (with SI or 100% Waiver)", note: "Standard non-EU fee is ~€11k–€15k/yr without waiver" },
-      { label: "Upfront Visa Bank Proof", value: "€0 (SI) or ~€10,000/yr", note: "SEK 10,584/mo required only if on tuition-only waiver" },
-      { label: "Legal Work Limit", value: "Unlimited Hours", note: "Must maintain full-time study pace" },
-      { label: "Post-Study Work Visa", value: "12 Months", note: "Job-seeking / business-start residence permit" }
+      { label: "SI award · 2027/28 call", value: "Tuition + SEK 12,000/month", note: "Kenyan recipients may also qualify for a one-time SEK 15,000 travel grant. Check the 2028/29 programme list when published." },
+      { label: "Living funds · 2026 rate", value: "SEK 10,656/month", note: "Use the rate for the permit application year and the number of months requested. A qualifying scholarship can document support." },
+      { label: "Student work", value: "15 hours/week in term", note: "General limit for new master’s permits from 11 June 2026. Summer months and certain academic work have exceptions." },
+      { label: "After graduation", value: "Up to 1 year", note: "Eligible graduates can apply for a separate permit to seek work or explore starting a business." }
     ],
-    tip: "One single SEK 900 (~€78) application on Universityadmissions.se lets you rank 4 programs (e.g., Karolinska Public Health, Jönköping Interventions in Childhood, Stockholm Public Health, Umeå/Gothenburg Public Health)."
+    tip: "Rank the course you would take if it were your only Swedish offer. An offer removes lower-ranked choices. Check the first-choice rule for your preferred university award before submitting.",
+    sources: [
+      { label: "SI scholarship terms", url: "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/" },
+      { label: "Ranking your choices", url: "https://www.universityadmissions.se/en/apply-to-masters/rank-your-selections-masters/" },
+      { label: "Study permit and work rules", url: "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html" },
+      { label: "Graduate permit", url: "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html" }
+    ]
   },
   {
     id: "norway",
-    name: "🇳🇴 Norway (NTNU)",
-    sub: "~€2,300/yr Childhood Studies",
-    headline: "Norway (NTNU Trondheim): The ~€2,300/yr Low-Tuition Gem",
-    summary: "Most Norwegian degrees cost €16k–€25k/yr, making them impractical—EXCEPT NTNU's MPhil in Childhood Studies, which sits in a special NOK 26,445–27,375/yr (~€2,300/yr) bracket.",
+    name: "🇳🇴 Norway",
+    sub: "NTNU fees and access to living funds",
+    headline: "Norway · Financing Childhood Studies at NTNU",
+    summary: "NTNU asks for evidence of living funds with the admission application. After admission, self-funded students using the university deposit transfer their living funds and pay tuition separately.",
     metrics: [
-      { label: "Annual Tuition (NTNU)", value: "~€2,300 / yr", note: "NOK 26,445 – 27,375 + ~€65 Sit semester fee" },
-      { label: "UDI Living Deposit", value: "~€14,500 (Refunded!)", note: "NOK 170,368 sent to NTNU & returned to your Norwegian account on arrival" },
-      { label: "Legal Work & Wages", value: "20 hrs/wk (~€18/hr)", note: "Full-time work allowed during summer/holidays" },
-      { label: "Application Deadline", value: "Dec 1, 2027", note: "Opens Oct 2027 — apply right after Sept UoN grad" }
+      { label: "Childhood Studies tuition", value: "NOK 27,375/year", note: "Published fee for 2027/28. Check the fee for your entering class and any semester charges." },
+      { label: "Living funds · 2026/27", value: "NOK 170,368", note: "NTNU explains how to document personal funds, sponsorship or approved funding with the application." },
+      { label: "First-year planning example", value: "NOK 197,743", note: "The two published figures combined, about €16,800 at an illustrative NOK 11.8 to €1, before fees, travel or arrival costs. Check the 2028 rates." },
+      { label: "Student work", value: "20 hours/week in term", note: "A qualifying study permit allows full-time work in the holidays." }
     ],
-    tip: "Because the ~€14,500 living deposit isn't a fee—it becomes your own rent and grocery money inside Norway—NTNU is an extraordinary low-tuition Nordic option if you can assemble that temporary visa deposit."
+    tip: "Keep cash for the first weeks outside the deposit. In Trondheim, initial access is through a limited cash card. Request the balance once you have a Norwegian bank account.",
+    sources: [
+      { label: "NTNU tuition", url: "https://www.ntnu.edu/studies/tuition-fee" },
+      { label: "NTNU financial evidence", url: "https://www.ntnu.edu/studies/financingandscholarships/is_self_financing" },
+      { label: "Accessing the deposit", url: "https://i.ntnu.no/wiki/-/wiki/English/Deposit%20account%20for%20international%20students" },
+      { label: "Norwegian study permit", url: "https://www.udi.no/en/want-to-apply/studies/studietillatelse/?c=ken" }
+    ]
   },
   {
     id: "estonia",
-    name: "🇪🇪 Estonia (Tallinn)",
-    sub: "€3,000/yr + Unlimited Work",
-    headline: "Estonia (Tallinn University): Lowest Burn + Strongest Tech/Service Jobs",
-    summary: "The safest self-funded + work-while-studying anchor in Europe, now supported by the brand-new Embassy of Estonia right in Westlands, Nairobi.",
+    name: "🇪🇪 Estonia",
+    sub: "Tallinn fees and the D-visa appointment",
+    headline: "Estonia · Tuition, living costs and the trip to Cairo",
+    summary: "Tallinn University’s Social Entrepreneurship MA charges €2,500 per semester at published rates. The school’s competitive fee awards cover one academic year, with a new ranking for the following year.",
     metrics: [
-      { label: "Annual Tuition (TLU)", value: "€3,000 / yr", note: "Paid €1,500 per semester (or €0 if winning Feb 1 SEMA waiver)" },
-      { label: "Dorm & Monthly Burn", value: "€500 – €650 / mo", note: "TLU dorms (dormitorium.ee): €185–€260/mo!" },
-      { label: "Upfront Visa Bank Proof", value: "€10,560 (€880 × 12)", note: "Personal or notarized sponsor bank statements" },
-      { label: "Work Rights & Stay-Back", value: "Unlimited Hrs + 9 Mos", note: "English jobs at Wise, Bolt, Veriff, support/KYC, hospitality" }
+      { label: "Tuition before discounts", value: "€5,000/year", note: "Non-EU students normally pay first-semester tuition before the final admission letter is issued." },
+      { label: "Rent and food estimate", value: "€550–€750/month", note: "The university estimates about €250 for a shared dorm place and €300–€500 for food. Add deposits, transport and personal costs." },
+      { label: "Study D-visa funds", value: "€880/month", note: "2026 benchmark for the requested visa period. Show the amount, regularity and sources of income for the previous three months." },
+      { label: "Student work", value: "Alongside full-time study", note: "There is no fixed hourly ceiling if work allows you to meet the full-time study requirements." }
     ],
-    tip: "Embassy Update: Contact Estonia's new Nairobi Embassy (19 General Mathenge Dr, Kofisi Kaskazi, Westlands — embassy.nairobi@mfa.ee) in early 2028 to confirm local D-visa biometrics so you don't even have to fly to Cairo."
+    tip: "Cairo is currently the Estonian mission in Africa handling D visas. Budget for an in-person appointment there and check the consular route again before travel. A two-year degree also requires a study residence permit.",
+    sources: [
+      { label: "Tallinn tuition and awards", url: "https://www.tlu.ee/en/yti/social-entrepreneurship" },
+      { label: "Fee payment timing", url: "https://www.tlu.ee/en/faq" },
+      { label: "Tallinn living costs", url: "https://www.tlu.ee/node/104735" },
+      { label: "D-visa evidence", url: "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa" },
+      { label: "Cairo appointments", url: "https://cairo.mfa.ee/when-will-the-decision-about-the-visa-be-made/" },
+      { label: "Study residence permit", url: "https://www.tlu.ee/node/10494" },
+      { label: "Student work rules", url: "https://www.studyinestonia.ee/working" }
+    ]
   },
   {
     id: "denmark",
     name: "🇩🇰 Denmark",
-    sub: "State Stipends + 3-Yr Visa",
-    headline: "Denmark (Copenhagen & Roskilde): State Scholarships + 3-Year Stay-Back",
-    summary: "High wages (~€18–€22/hr), automatic scholarship evaluation at UCPH, a full tuition + DKK 7,800/mo (~€1,045/mo) state stipend option at Roskilde, and Europe's longest post-study visa.",
+    sub: "Copenhagen funding and permit rules",
+    headline: "Denmark · Check the Global Health funding call",
+    summary: "The University of Copenhagen considers eligible applicants for government funding automatically. The university selects the participating programmes each year. Verify that Global Health is included for 2028.",
     metrics: [
-      { label: "State Scholarship", value: "100% Waiver + Stipend", note: "RUC offers ~€1,045/mo stipend; UCPH auto-evaluates top admits" },
-      { label: "Legal Work & Wages", value: "20 hrs/wk (~€20/hr)", note: "Full-time June–August in Greater Copenhagen" },
-      { label: "Post-Study Work Visa", value: "3 Years", note: "Longest job-seeking permit in the Nordics" },
-      { label: "Main Deadline", value: "Jan 15, 2028", note: "Requires IELTS/TOEFL unless faculty-exempt" }
+      { label: "Scholarship", value: "Annual programme selection", note: "Use the published award terms and your offer to budget the remaining tuition, living costs and overseas course expenses." },
+      { label: "Living funds · 2026 rate", value: "DKK 7,426/month", note: "Up to 12 months of evidence. SIRI also accepts paid first-semester tuition as proof of financial self-support for fee-paying students." },
+      { label: "Student work", value: "90 hours/calendar month", note: "For the state-approved route, September to May. Full-time work is allowed in June, July and August." },
+      { label: "After graduation", value: "Up to 1 year", note: "Ordinary master’s study-permit applications filed from 1 October 2026 follow the new job-seeking rule." }
     ],
-    tip: "At Roskilde University (Social Entrepreneurship & Management), upload a dedicated scholarship motivation letter and CV inside the admission portal to compete for the 100% waiver + DKK 7,800/mo grant."
+    tip: "Copenhagen requires international applicants to document at least 5 ECTS each in qualitative and quantitative methods. Include the compulsory overseas component in your travel budget.",
+    sources: [
+      { label: "Global Health admissions", url: "https://www.ku.dk/studies/masters/global-health" },
+      { label: "Copenhagen scholarships", url: "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students" },
+      { label: "Student funds and work", url: "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education/" },
+      { label: "October 2026 permit change", url: "https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/09/SIRI---Nye-regler-for-studerende" }
+    ]
   },
   {
     id: "finland",
     name: "🇫🇮 Finland",
-    sub: "Helsinki 100% Waiver / Turku",
-    headline: "Finland: IELTS-Exempt + 2-Year Post-Study Visa",
-    summary: "Target University of Helsinki for 100% tuition waivers + English student jobs, and keep Turku's Public Mental Health on radar if co-funded.",
+    sub: "First-year funds after a tuition discount",
+    headline: "Finland · Add unpaid tuition to the living-funds requirement",
+    summary: "For a first study permit, Migri asks for money for living expenses plus any unpaid first-year tuition. Expected earnings from finding work in Finland cannot be used for this initial proof.",
     metrics: [
-      { label: "Best Tuition Deal", value: "€0 (Helsinki 100% Waiver)", note: "Tampere/JYU offer 50% (€6k/yr); Turku MPMH is €10k Yr 1" },
-      { label: "Migri Bank Proof", value: "€9,600 / yr (€800/mo)", note: "Must be in your account for residence permit" },
-      { label: "Work Rights & Stay-Back", value: "30 hrs/wk + 2 Yrs", note: "English student jobs are mainly in Helsinki, scarce in smaller cities" },
-      { label: "English Test Rule", value: "IELTS Waived!", note: "Kenyan BA + UoN Medium of Instruction letter accepted" }
+      { label: "First-year living funds", value: "€9,600", note: "Current benchmark of €800 per month for a standard year. Check Migri’s rate when you apply." },
+      { label: "Example with Turku tuition", value: "€19,600 for year one", note: "€9,600 for living costs plus €10,000 tuition if the early-payment discount applies. Add travel and insurance." },
+      { label: "Student work", value: "30 hours/week on average", note: "The average is calculated across the year. Work included in your degree has separate rules." },
+      { label: "After graduation", value: "Up to 2 years", note: "Eligible graduates may apply for a residence permit to seek work or start a business." }
     ],
-    tip: "Because smaller Finnish cities (Turku, Tampere, Kuopio) have tight job markets for non-Finnish speakers, only accept a partial-fee Finnish offer if your living costs are already comfortably covered."
+    tip: "Compare the full tuition invoice with the award letter before accepting. For year two, check any credit, language-study and scholarship application requirements.",
+    sources: [
+      { label: "Migri financial evidence", url: "https://migri.fi/en/income-requirement-for-students" },
+      { label: "Turku discounts", url: "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees" },
+      { label: "Student work", url: "https://migri.fi/en/working-and-internships-during-studies" },
+      { label: "Graduate permit", url: "https://migri.fi/en/residence-permit-to-look-for-work" }
+    ]
   },
   {
     id: "germany",
     name: "🇩🇪 Germany",
-    sub: "€0 Public Tuition + 18-Mo Visa",
-    headline: "Germany: €0 Public University Tuition + DAAD Scholarships",
-    summary: "Most German public universities charge zero tuition even for non-EU students—making Germany a powerhouse comparison alongside Tallinn and Trondheim.",
+    sub: "LMU Epidemiology and study funds",
+    headline: "Germany · Price the specific degree",
+    summary: "LMU Munich’s English-taught MSc Epidemiology accepts psychology graduates and charges a student-services fee. Other public health degrees can charge tuition. Hamburg’s MPH, for example, lists €7,200 for the programme.",
     metrics: [
-      { label: "Public Uni Tuition", value: "€0 / year", note: "Only ~€250–€350/sem admin & transit ticket (outside Baden-Württemberg)" },
-      { label: "Blocked Account", value: "€11,904 / yr (€992/mo)", note: "Released monthly into your German bank account for rent/food" },
-      { label: "Work Rights & Stay-Back", value: "140 Full Days + 18 Mos", note: "Plus DAAD EPOS full scholarships once at 2 yrs work exp" },
-      { label: "Deadlines", value: "Aug '27 (DAAD) / Spring '28", note: "Check Bielefeld, Charité Berlin, Hamburg, Bremen MPHs" }
+      { label: "LMU programme tuition", value: "€0", note: "Budget separately for the student-services fee and Munich housing. Applicants in Kenya should also allow for the GRE." },
+      { label: "Proof of living funds", value: "€11,904/year", note: "2026 benchmark. A blocked account is one accepted route, with €992 released monthly at this rate." },
+      { label: "Student work", value: "140 full or 280 half days", note: "Annual work allowance for international students. The federal portal also describes a 20-hour weekly option." },
+      { label: "After graduation", value: "Up to 18 months", note: "Eligible graduates may apply for a residence permit to look for qualified employment." }
     ],
-    tip: "Like Norway's deposit, Germany's €11,904 blocked account is 100% your own living money paid out at €992/month once you arrive—with €0 lost to tuition fees."
+    tip: "For LMU, check the German grade equivalent and the GRE requirement before booking the exam. For other degrees, check teaching language and the non-EU tuition invoice individually.",
+    sources: [
+      { label: "LMU fees", url: "https://www.med.lmu.de/en/study/masters-of-science/epidemiology/our-programme/" },
+      { label: "LMU admissions", url: "https://www.med.lmu.de/en/study/masters-of-science/epidemiology/how-to-apply/" },
+      { label: "Hamburg MPH fees", url: "https://www.haw-hamburg.de/en/master-public-health/" },
+      { label: "German student visa", url: "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying" }
+    ]
   }
 ];
 
-const DEFAULT_ORGS = [
-  { name: "Org 1: Youth Mental Health / Public Health NGO", hrsPerWeek: 18, weeks: 52, stamped: true, leadership: true },
-  { name: "Org 2: UoN Counseling Practicum / Clinic Attachment", hrsPerWeek: 35, weeks: 16, stamped: true, leadership: false },
-  { name: "Org 3: Post-Exam Public Health / Counseling Role (2027–28)", hrsPerWeek: 40, weeks: 38, stamped: true, leadership: true }
+const HOURS_TARGET = 3000;
+const HOURS_LOG_KEY = "joy_plan_hours_v2";
+
+// These exact presets identify untouched examples from the earlier tracker.
+const LEGACY_HOUR_EXAMPLES = [
+  ["Org 1: Youth Mental Health / Public Health NGO", 18, 52, true, true],
+  ["Org 2: UoN Counseling Practicum / Clinic Attachment", 35, 16, true, false],
+  ["Org 3: Post-Exam Public Health / Counseling Role (2027–28)", 40, 38, true, true]
 ];
+
+function loadHourEntries() {
+  let rows = [];
+  let legacy = false;
+  try {
+    const saved = localStorage.getItem(HOURS_LOG_KEY);
+    legacy = saved === null;
+    const parsed = JSON.parse(saved ?? localStorage.getItem(STORAGE_KEYS.hours) ?? "[]");
+    if (Array.isArray(parsed)) rows = parsed;
+  } catch {
+    // An unreadable or unavailable local log can still be started in this tab.
+  }
+
+  return LEGACY_HOUR_EXAMPLES.map(([name, rate, weeks, stamped, leadership], idx) => {
+    let entry = rows[idx] || {};
+    const untouched = entry.name === name && Number(entry.hrsPerWeek) === rate &&
+      Number(entry.weeks) === weeks && entry.stamped === stamped && entry.leadership === leadership;
+    if (legacy && untouched) entry = {};
+
+    return {
+      name: String(entry.name ?? ""),
+      hrsPerWeek: String(entry.hrsPerWeek ?? ""),
+      weeks: String(entry.weeks ?? ""),
+      period: String(entry.period ?? ""),
+      referee: String(entry.referee ?? ""),
+      leadership: entry.leadership === true,
+      stamped: entry.stamped === true,
+      documented: !legacy && entry.documented === true,
+      needsReview: legacy ? Object.keys(entry).length > 0 : entry.needsReview === true
+    };
+  });
+}
 
 const ROADMAP_PHASES = [
   {
-    phase: "Phase 1 · Dec 2026 – May 2027",
-    title: "Final UoN Semesters & Hour Logging",
+    phase: "December 2026 – May 2027",
+    title: "Build your academic and work record",
     tasks: [
-      { id: "t1", text: "Protect final-year UoN GPA—especially in Research Methods, Statistics, and Health Psychology units." },
-      { id: "t2", text: "Consolidate internships, clinic work, and NGO volunteering into at most 3 registered organizations that have official rubber stamps." },
-      { id: "t3", text: "Step into an explicit Team/Project Lead mandate (e.g., coordinating a youth wellbeing outreach or peer-counseling team) for your SI & Chevening Leadership forms." }
+      { id: "t1", text: "Prioritise your final-year grades in research methods, statistics and health psychology." },
+      { id: "map-course-credits", text: "List your course credits, keep the syllabi and save your independent research project. Map qualitative and quantitative methods separately for Copenhagen and the relevant psychology or education credits for Helsinki." },
+      { id: "verify-work-history", text: "Record each role’s dates, actual hours, duties and supervisor. Keep examples of leadership and check which roles the Swedish Institute accepts as work experience." }
+    ],
+    sources: [
+      { label: "Copenhagen admissions", url: "https://www.ku.dk/studies/masters/global-health" },
+      { label: "SI work requirements", url: "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/" }
     ]
   },
   {
-    phase: "Phase 2 · June – Sept 2027",
-    title: "First Full-Ride Call, IELTS & UoN Graduation",
+    phase: "June – September 2027",
+    title: "Check the award date and English evidence",
     tasks: [
-      { id: "t4", text: "JUNE–JULY 2027: Submit Stage 1 for Ireland Fellows Programme – Africa (earliest Autumn 2028 full scholarship!)." },
-      { id: "t5", text: "AUG/SEPT 2027: Sit IELTS Academic in Nairobi (aim for 6.5+ overall, no band below 6.0) to unlock Estonia, Denmark, Norway & EU options." },
-      { id: "t6", text: "SEPT 2027: Aim for UoN's September graduation ceremony and collect official transcripts, degree certificate, and Registrar Medium of Instruction (MOI) letter." }
+      { id: "irish-invitation", text: "Ireland Fellows has announced a June–July 2027 reopening. For Kenya, check your partner-organisation invitation and whether you will already hold the degree certificate and final transcripts required by the previous call. A September award would miss that window under the same rules." },
+      { id: "t6", text: "Collect your official University of Nairobi degree certificate and final transcripts once issued. Ask the registrar for a letter confirming the language of instruction and record your degree completion date." },
+      { id: "select-language-proof", text: "Check English evidence for each programme. For the Europubhealth+ Dublin or Sheffield pathway, the 2027 IELTS benchmark was 6.5 overall with 6.0 in each component. Verify the 2028 pathway before booking a test." },
+      { id: "compare-first-year-cash", text: "Calculate cash due before travel for each shortlisted course, including tuition, permit funds, a housing deposit and travel. Build the first estimate using zero student-job income." }
+    ],
+    sources: [
+      { label: "Irish intake announcement", url: "https://api.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/" },
+      { label: "Ireland Fellows eligibility", url: "https://api.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/ireland-fellows-africa/" },
+      { label: "Europubhealth+ pathways", url: "https://www.europubhealth.org/admission-requirements/" }
     ]
   },
   {
-    phase: "Phase 3 · Oct – Dec 1, 2027",
-    title: "Autumn Full-Ride Calls & NTNU Norway",
+    phase: "October – December 2027",
+    title: "Find the 2028 calls and set your deadlines",
     tasks: [
-      { id: "t7", text: "OCT–NOV 2027: Submit UK Chevening Scholarship application (Global / Child & Adolescent Mental Health) using your 2,800+ hours." },
-      { id: "t8", text: "OCT 2027: Request uni-assist Evaluation Report if applying to SPOT Erasmus Mundus (takes 4–6 weeks)." },
-      { id: "t9", text: "BY DEC 1, 2027: Apply to NTNU Trondheim's MPhil in Childhood Studies (~€2,300/yr gem) + check EMJM FLOURISH Dec deadline." }
+      { id: "confirm-autumn-calls", text: "Check Erasmus Mundus and Belgian scholarship lists for named, funded 2028 programmes. Check the Commonwealth Master’s call and Kenyan nomination rules if you are considering the UK. Record deadline, eligibility and evidence for each course you keep." },
+      { id: "verify-ntnu-cycle", text: "Check NTNU Childhood Studies as soon as the new admissions cycle appears. Its published non-EU timetable uses 1 December for applications and supporting documents, including proof of living funds. Verify the year and tuition before submitting." },
+      { id: "choose-sweden-ranking", text: "Jönköping’s published central application opens 18 October 2027. For your Swedish choices, match programme codes to the 2028/29 SI list when released and check which university waiver requires first preference." },
+      { id: "december-finland-check", text: "Check Finnish admissions in December. Tampere’s preceding Public and Global Health window was scheduled for 14 December 2026 to 7 January 2027. Record the actual closing date for 2028 entry." }
+    ],
+    sources: [
+      { label: "NTNU non-EU admissions", url: "https://www.ntnu.edu/studies/mpchild/admission" },
+      { label: "Jönköping 2028 dates", url: "https://ju.se/en/education/our-programmes/masters-programmes/interventions-in-childhood-one-year-hac14" },
+      { label: "Tampere programme", url: "https://www.tuni.fi/en/tau/masters-programmes/public-and-global-health" },
+      { label: "Belgian eligible programmes", url: "https://www.vliruos.be/get-funded/study-scholarships" },
+      { label: "Commonwealth Master’s", url: "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/" }
     ]
   },
   {
-    phase: "Phase 4 · January 2028",
-    title: "Sweden, Denmark, Finland & Erasmus Mundus",
+    phase: "January – March 2028",
+    title: "Submit applications and scholarship evidence",
     tasks: [
-      { id: "t10", text: "BY JAN 15, 2028: Submit 4 ranked choices on Universityadmissions.se (Karolinska, Jönköping, Stockholm Univ, Umeå/Gothenburg)." },
-      { id: "t11", text: "BY JAN 15, 2028: Apply to UCPH Global Health & Roskilde Social Entrepreneurship (with state scholarship motivation letter)." },
-      { id: "t12", text: "JAN 2028: Submit Studyinfo.fi (Univ of Helsinki 100% waiver track) + Europubhealth+ & SPOT Erasmus Mundus scholarships." }
+      { id: "ju-confirmed-close", text: "If you choose Jönköping’s Interventions in Childhood, its Universityadmissions.se application closes 17 January 2028. Confirm the deadlines for every other Swedish course, payment and supporting document in the portal." },
+      { id: "submit-active-programmes", text: "Use each programme’s published deadline for Denmark, Finland and Erasmus Mundus. Submit the admission documents and, where required, a separate scholarship application. Keep the submission receipts." },
+      { id: "submit-scholarship-evidence", text: "When the 2028/29 SI call is published, confirm Kenya’s hours cut-off, programme eligibility and the templates for work and leadership. Prepare university scholarship forms for any ranking and deadlines that apply." },
+      { id: "check-secondary-options", text: "If still shortlisted, verify Tallinn Social Entrepreneurship’s 2028 fee-waiver terms and LMU Epidemiology’s GRE and application dates. Both have costs to plan for before an offer." }
+    ],
+    sources: [
+      { label: "Jönköping 2028 dates", url: "https://ju.se/en/education/our-programmes/masters-programmes/interventions-in-childhood-one-year-hac14" },
+      { label: "Swedish admissions calendar", url: "https://www.universityadmissions.se/en/key-dates-and-deadlines/" },
+      { label: "SI scholarship call", url: "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/" },
+      { label: "Tallinn award conditions", url: "https://www.tlu.ee/en/yti/social-entrepreneurship" },
+      { label: "LMU admission process", url: "https://www.med.lmu.de/en/study/masters-of-science/epidemiology/how-to-apply/" }
     ]
   },
   {
-    phase: "Phase 5 · Feb – March 1, 2028",
-    title: "SI Full Stipend, Belgium & Tallinn University",
+    phase: "When offers arrive · spring and summer 2028",
+    title: "Choose an affordable offer and arrange the move",
     tasks: [
-      { id: "t13", text: "BY FEB 1, 2028: Apply to Tallinn Univ Social Entrepreneurship (to compete for the 100% SOGOLAS tuition waiver)." },
-      { id: "t14", text: "MID-FEB 2028: Upload signed & rubber-stamped SI 3,000-Hour + Leadership forms on si.se + Swedish university waiver forms + Belgium VLIR-UOS." },
-      { id: "t15", text: "BY MARCH 1, 2028: Submit Tallinn University Well-Being and Health Behaviour MA (€3,000/yr anchor) on DreamApply." }
-    ]
-  },
-  {
-    phase: "Phase 6 · April – August 2028",
-    title: "Offers, Nairobi Visas & Relocation",
-    tasks: [
-      { id: "t16", text: "APRIL–MAY 2028: Compare full-stipend offers vs. low-tuition offers (NTNU €2.3k / Tallinn €3k / 100%-waiver Sweden) and accept your best match." },
-      { id: "t17", text: "MAY–JUNE 2028: File residence permit / D-visa in Nairobi (check Estonian Embassy in Westlands at embassy.nairobi@mfa.ee or Nordic VFS) with bank/scholarship proof + book student dorms early!" }
+      { id: "compare-written-offers", text: "Compare the written awards, tuition for both years, scholarship renewal terms, local rent and the cash available on arrival. Accept by the deadline on the chosen offer." },
+      { id: "book-permit-route", text: "Check the permit authority’s current funds requirement and appointment location for Kenyan applicants. For Estonia, budget for Cairo unless a new D-visa processing location is published." },
+      { id: "arrange-arrival", text: "Arrange housing, insurance and the first weeks’ spending money. If you use NTNU’s deposit account, allow for the time needed to open your own Norwegian account." }
+    ],
+    sources: [
+      { label: "Estonian D-visa appointments", url: "https://cairo.mfa.ee/when-will-the-decision-about-the-visa-be-made/" },
+      { label: "NTNU deposit access", url: "https://i.ntnu.no/wiki/-/wiki/English/Deposit%20account%20for%20international%20students" }
     ]
   }
 ];
@@ -527,13 +608,39 @@ let activeRegion = "All";
 let activeFunding = "all";
 let activeIelts = "all";
 let searchQuery = "";
-let starredIds = JSON.parse(localStorage.getItem(STORAGE_KEYS.starred) || "[]");
+let starredIds = loadShortlist();
 let activeCountryId = "sweden";
-let orgsState = JSON.parse(localStorage.getItem(STORAGE_KEYS.hours) || "null") || DEFAULT_ORGS;
-let completedTasks = JSON.parse(localStorage.getItem(STORAGE_KEYS.tasks) || "{}");
+let orgsState = loadHourEntries();
+let completedTasks = readSavedJSON(STORAGE_KEYS.tasks, {});
+if (!completedTasks || typeof completedTasks !== "object" || Array.isArray(completedTasks)) completedTasks = {};
+
+function readPreference(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    document.getElementById("storageNotice").hidden = false;
+    return null;
+  }
+}
+
+function savePreference(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    document.getElementById("storageNotice").hidden = false;
+  }
+}
+
+function readSavedJSON(key, fallback) {
+  try {
+    return JSON.parse(readPreference(key) ?? "null") ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
 
 function initTheme() {
-  const saved = localStorage.getItem(STORAGE_KEYS.theme);
+  const saved = readPreference(STORAGE_KEYS.theme);
   if (saved === "dark") {
     document.documentElement.setAttribute("data-theme", "dark");
   }
@@ -547,198 +654,175 @@ function updateThemeBtnLabel() {
   btn.textContent = isDark ? "☀ Light" : "☾ Dark";
 }
 
+function loadShortlist() {
+  const saved = readSavedJSON(STORAGE_KEYS.starred, []);
+  if (!Array.isArray(saved)) return [];
+  // Old cards combined courses with different entry and funding requirements.
+  const splitCards = {
+    "umea-gu-mph": ["umea-mph", "gu-mph"],
+    "helsinki-cos": ["helsinki-social-psych", "helsinki-changing-education"],
+    "emjm-spot-euro": ["emjm-europubhealth", "emjm-spot"]
+  };
+  return [...new Set(saved.filter(id => typeof id === "string").flatMap(id => Object.hasOwn(splitCards, id) ? splitCards[id] : [id]))];
+}
+
+function sourceLinks(sources) {
+  return sources.map(source => `<a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.label}</a>`).join(" · ");
+}
+
 function renderPrograms() {
   const grid = document.getElementById("programsGrid");
-  const countEl = document.getElementById("resultsCount");
-  if (!grid) return;
-
-  const filtered = PROGRAMS.filter((p) => {
-    if (activeRegion === "Starred" && !starredIds.includes(p.id)) return false;
-    if (activeRegion !== "All" && activeRegion !== "Starred" && p.region !== activeRegion) return false;
-
-    if (activeFunding === "full-stipend" && p.fundingType !== "full-stipend") return false;
-    if (activeFunding === "low-tuition" && !p.lowTuition) return false;
-    if (activeFunding === "waiver" && !p.waiverAvailable) return false;
-
-    if (activeIelts === "waived" && !p.ieltsWaived) return false;
-
-    if (searchQuery.trim()) {
-      const q = searchQuery.toLowerCase();
-      const hay = `${p.country} ${p.uni} ${p.title} ${p.focusTag} ${p.desc}`.toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
-
-  countEl.textContent = `Showing ${filtered.length} of ${PROGRAMS.length} programs (${starredIds.length} starred)`;
-
-  if (filtered.length === 0) {
-    grid.innerHTML = `<div class="strategy-card" style="grid-column: 1 / -1; text-align:center; padding: 2rem;">
-      <h3>No programs match those exact filters</h3>
-      <p>Try resetting a filter pill above to see all options across the Nordics, Estonia, and Europe.</p>
-    </div>`;
-    return;
-  }
-
-  grid.innerHTML = filtered
-    .map((p) => {
-      const isStarred = starredIds.includes(p.id);
-      return `
-      <article class="program-card ${isStarred ? "starred" : ""}">
+  if (!grid.querySelector(".program-card")) {
+    grid.innerHTML = PROGRAMS.map(p => `
+      <article class="program-card" id="card-${p.id}">
         <div>
           <div class="card-top">
             <span class="country-badge">${p.flag} ${p.country} · ${p.duration}</span>
-            <button class="star-btn ${isStarred ? "active" : ""}" data-star="${p.id}" aria-label="Bookmark program">
-              ${isStarred ? "★ Shortlisted" : "☆ Shortlist"}
-            </button>
+            <button class="star-btn" type="button" data-star="${p.id}" aria-describedby="title-${p.id}">☆ Shortlist</button>
           </div>
           <div class="program-uni">${p.uni}</div>
-          <h3 class="program-title">${p.title}</h3>
-          <div class="badge-group">
-            <span class="badge badge-pine">${p.focusTag}</span>
-            ${p.ieltsWaived ? `<span class="badge badge-blue">IELTS Waived (UoN BA)</span>` : `<span class="badge badge-gold">IELTS / Test Needed</span>`}
-          </div>
+          <h3 class="program-title" id="title-${p.id}">${p.title}</h3>
+          <div class="badge-group"><span class="badge badge-pine">${p.focusTag}</span></div>
           <p class="program-desc">${p.desc}</p>
         </div>
-
         <div>
           <div class="card-stats num">
-            <div>
-              <span class="stat-label">Cost / Scholarship</span>
-              <span class="stat-val">${p.tuitionText}</span>
-            </div>
-            <div>
-              <span class="stat-label">2028 Intake Window</span>
-              <span class="stat-val">${p.deadline}</span>
-            </div>
+            <div><span class="stat-label">Fees and funding</span><span class="stat-val">${p.tuitionText}</span></div>
+            <div><span class="stat-label">Application timing</span><span class="stat-val">${p.deadline}</span></div>
           </div>
-
           <div class="card-details" id="details-${p.id}">
-            <ul>
-              ${p.highlights.map((h) => `<li>${h}</li>`).join("")}
-            </ul>
+            <p><strong>English evidence.</strong> ${p.englishText}</p>
+            <ul>${p.highlights.map(h => `<li>${h}</li>`).join("")}</ul>
+            <p class="source-links">${sourceLinks(p.sources)}</p>
           </div>
-
-          <div class="card-actions" style="margin-top: 0.75rem;">
-            <button class="btn-secondary" data-toggle="${p.id}">Key Rules & Tips ▾</button>
-            <a class="btn-link" href="${p.url}" target="_blank" rel="noopener noreferrer">Official Page ↗</a>
+          <div class="card-actions">
+            <button class="btn-secondary" type="button" data-toggle="${p.id}" aria-controls="details-${p.id}" aria-expanded="false">Entry and funding details ▾</button>
+            <a class="btn-link" href="${p.url}" target="_blank" rel="noopener noreferrer">Programme page ↗</a>
           </div>
         </div>
-      </article>`;
-    })
-    .join("");
+      </article>`).join("");
+  }
+
+  const query = searchQuery.trim().toLocaleLowerCase();
+  let visibleCount = 0;
+  let starredCount = 0;
+  for (const p of PROGRAMS) {
+    const card = document.getElementById(`card-${p.id}`);
+    const star = card.querySelector("[data-star]");
+    const isStarred = starredIds.includes(p.id);
+    const inRegion = activeRegion === "All" || activeRegion === p.region || (activeRegion === "Starred" && isStarred);
+    const fundingMatches = activeFunding === "all" || p.fundingPaths.includes(activeFunding);
+    const englishMatches = activeIelts === "all" || p.englishDegree;
+    const searchable = [p.country, p.uni, p.title, p.focusTag, p.desc, p.tuitionText, p.englishText, ...p.highlights, ...p.sources.map(s => s.label)].join(" ").toLocaleLowerCase();
+    card.hidden = !(inRegion && fundingMatches && englishMatches && searchable.includes(query));
+    card.classList.toggle("starred", isStarred);
+    star.classList.toggle("active", isStarred);
+    star.setAttribute("aria-pressed", String(isStarred));
+    star.textContent = isStarred ? "★ Shortlisted" : "☆ Shortlist";
+    if (isStarred) starredCount++;
+    if (!card.hidden) visibleCount++;
+  }
+
+  document.getElementById("resultsCount").textContent = `${visibleCount} of ${PROGRAMS.length} programmes · ${starredCount} shortlisted`;
+  const empty = document.getElementById("emptyResults");
+  empty.hidden = visibleCount > 0;
+  empty.textContent = activeRegion === "Starred" && !starredCount ? "Use ☆ Shortlist on a programme to save it here." : "No programmes match these filters. Try another destination or funding route.";
+  const hasRetired = starredIds.some(id => !PROGRAMS.some(p => p.id === id));
+  document.getElementById("retiredShortlist").hidden = activeRegion !== "Starred" || !hasRetired;
 }
 
 function renderSimulator() {
-  const tabsEl = document.getElementById("countryTabs");
-  const panelEl = document.getElementById("simPanel");
-  if (!tabsEl || !panelEl) return;
-
-  tabsEl.innerHTML = COUNTRIES.map(
-    (c) => `
-    <button class="country-tab ${c.id === activeCountryId ? "active" : ""}" data-country="${c.id}">
-      <div>
-        <span class="country-tab-title">${c.name}</span>
-        <span class="country-tab-sub">${c.sub}</span>
-      </div>
-      <span>→</span>
-    </button>
-  `
-  ).join("");
-
-  const current = COUNTRIES.find((c) => c.id === activeCountryId) || COUNTRIES[0];
-  panelEl.innerHTML = `
-    <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem;">${current.headline}</h3>
-    <p style="margin: 0; color: var(--ink-secondary); font-size: 0.94rem;">${current.summary}</p>
-    <div class="sim-metrics num">
-      ${current.metrics
-        .map(
-          (m) => `
-        <div class="metric-box">
-          <span class="label">${m.label}</span>
-          <span class="value">${m.value}</span>
-          <span class="note">${m.note}</span>
+  const tabs = document.getElementById("countryTabs");
+  const panels = document.getElementById("simPanel");
+  if (!tabs.children.length) {
+    tabs.innerHTML = COUNTRIES.map(c => `
+      <button class="country-tab" type="button" data-country="${c.id}" aria-controls="country-${c.id}">
+        <span><span class="country-tab-title">${c.name}</span><span class="country-tab-sub">${c.sub}</span></span>
+        <span aria-hidden="true">→</span>
+      </button>`).join("");
+    panels.innerHTML = COUNTRIES.map(c => `
+      <section class="sim-panel" id="country-${c.id}" aria-labelledby="heading-${c.id}">
+        <h3 id="heading-${c.id}">${c.headline}</h3>
+        <p class="country-summary">${c.summary}</p>
+        <div class="sim-metrics num">
+          ${c.metrics.map(m => `<div class="metric-box">
+            <span class="label">${m.label}</span><span class="value">${m.value}</span><span class="note">${m.note}</span>
+          </div>`).join("")}
         </div>
-      `
-        )
-        .join("")}
-    </div>
-    <div class="callout-box">
-      <strong>Insider Tip for Joy:</strong> ${current.tip}
-    </div>
-  `;
+        <p class="callout-box">${c.tip}</p>
+        <p class="source-links">${sourceLinks(c.sources)}</p>
+      </section>`).join("");
+  }
+  for (const tab of tabs.children) {
+    const active = tab.dataset.country === activeCountryId;
+    tab.classList.toggle("active", active);
+    tab.setAttribute("aria-pressed", String(active));
+    document.getElementById(tab.getAttribute("aria-controls")).hidden = !active;
+  }
+}
+
+function hoursForEntry(entry) {
+  const rate = Number(entry.hrsPerWeek);
+  const weeks = Number(entry.weeks);
+  const hours = rate * weeks;
+  if (rate < 0 || rate > 168 || weeks < 0 || !Number.isFinite(hours) || hours > Number.MAX_SAFE_INTEGER) {
+    return null;
+  }
+  return hours;
+}
+
+function formatHours(hours) {
+  // Truncate the displayed fraction so 2,999.999 cannot appear to meet 3,000.
+  if (hours > 0 && hours < 0.01) return "<0.01";
+  const amount = Math.trunc(hours * 100) / 100;
+  return amount.toLocaleString(undefined, { maximumFractionDigits: 2 });
 }
 
 function renderHoursCalc() {
   const container = document.getElementById("orgRows");
-  if (!container) return;
-
-  container.innerHTML = orgsState
-    .map((org, idx) => {
-      const subtotal = Math.max(0, Math.round((Number(org.hrsPerWeek) || 0) * (Number(org.weeks) || 0)));
-      return `
-      <div class="org-row">
-        <div class="org-row-header num">
-          <span>Organization ${idx + 1} (Max 3 Allowed by SI)</span>
-          <strong>${subtotal.toLocaleString()} hrs</strong>
-        </div>
-        <div class="org-inputs">
-          <input type="text" data-org-idx="${idx}" data-field="name" value="${org.name.replace(/"/g, "&quot;")}" placeholder="Organization name" aria-label="Organization name" />
-          <input type="number" min="0" max="60" data-org-idx="${idx}" data-field="hrsPerWeek" value="${org.hrsPerWeek}" placeholder="Hrs/wk" aria-label="Hours per week" />
-          <input type="number" min="0" max="260" data-org-idx="${idx}" data-field="weeks" value="${org.weeks}" placeholder="Weeks" aria-label="Total weeks" />
-        </div>
-        <div class="org-checks">
-          <label>
-            <input type="checkbox" data-org-idx="${idx}" data-field="stamped" ${org.stamped ? "checked" : ""} />
-            Has official org rubber stamp
-          </label>
-          <label>
-            <input type="checkbox" data-org-idx="${idx}" data-field="leadership" ${org.leadership ? "checked" : ""} />
-            Includes team / project leadership
-          </label>
-        </div>
-      </div>
-    `;
-    })
-    .join("");
-
+  const template = document.getElementById("experienceRow");
+  const rows = orgsState.map((entry, idx) => {
+    const row = template.content.firstElementChild.cloneNode(true);
+    row.dataset.orgIdx = idx;
+    row.setAttribute("aria-label", `Employer ${idx + 1}`);
+    row.querySelector("[data-employer-label]").textContent = `Employer ${idx + 1}`;
+    row.querySelector("[data-import-note]").hidden = !entry.needsReview;
+    row.querySelectorAll("[data-field]").forEach((input) => {
+      const value = entry[input.dataset.field];
+      if (input.type === "checkbox") input.checked = value;
+      else input.value = value;
+    });
+    return row;
+  });
+  container.replaceChildren(...rows);
   updateHoursSummary();
 }
 
 function updateHoursSummary() {
-  const total = orgsState.reduce(
-    (sum, o) => sum + Math.max(0, Math.round((Number(o.hrsPerWeek) || 0) * (Number(o.weeks) || 0))),
-    0
-  );
-  const allStamped = orgsState.every((o) => (Number(o.hrsPerWeek) * Number(o.weeks) === 0 ? true : o.stamped));
-  const hasLeadership = orgsState.some((o) => o.leadership && Number(o.hrsPerWeek) * Number(o.weeks) > 0);
-
-  const totalEl = document.getElementById("totalHoursText");
-  const fillEl = document.getElementById("hoursMeterFill");
-  const pillsEl = document.getElementById("unlockPills");
-  if (!totalEl || !fillEl || !pillsEl) return;
-
-  const pct = Math.min(100, Math.round((total / 3200) * 100));
-  fillEl.style.width = `${pct}%`;
-  totalEl.textContent = `${total.toLocaleString()} cumulative hours`;
-
-  const siReady = total >= 3000 && allStamped && hasLeadership;
-  const chevReady = total >= 2800;
-
-  pillsEl.innerHTML = `
-    <span class="unlock-pill ${chevReady ? "unlocked" : ""}">
-      ${chevReady ? "✓" : "○"} UK Chevening (≥2,800 hrs)
-    </span>
-    <span class="unlock-pill ${total >= 3000 ? "unlocked" : ""}">
-      ${total >= 3000 ? "✓" : "○"} Sweden SI Hours (≥3,000 hrs)
-    </span>
-    <span class="unlock-pill ${hasLeadership ? "unlocked" : ""}">
-      ${hasLeadership ? "✓" : "○"} Leadership Mandate
-    </span>
-    <span class="unlock-pill ${allStamped ? "unlocked" : ""}">
-      ${allStamped ? "✓" : "○"} Official Rubber Stamps (${siReady ? "SI Ready!" : "Check"})
-    </span>
-  `;
+  let documented = 0;
+  let pending = 0;
+  const rows = document.getElementById("orgRows").children;
+  orgsState.forEach((entry, idx) => {
+    const hours = hoursForEntry(entry);
+    const row = rows[idx];
+    const confirm = row.querySelector('[data-field="documented"]');
+    confirm.disabled = !entry.name.trim() || !hours;
+    row.querySelector("[data-row-hours]").textContent = hours === null
+      ? "Check the hours and weeks"
+      : `${formatHours(hours)} hours`;
+    if (hours === null) return;
+    if (entry.documented && !confirm.disabled) documented += hours;
+    else pending += hours;
+  });
+  const remaining = Math.max(0, HOURS_TARGET - documented);
+  document.getElementById("totalHoursText").textContent = `${formatHours(documented)} documented hours`;
+  const meter = document.getElementById("hoursMeter");
+  meter.setAttribute("aria-valuenow", Math.min(HOURS_TARGET, documented));
+  meter.setAttribute("aria-valuetext", `${formatHours(documented)} of 3,000 hours documented`);
+  document.getElementById("hoursMeterFill").style.width = `${Math.min(100, documented / HOURS_TARGET * 100)}%`;
+  const progress = remaining > 0 ? `${formatHours(remaining)} hours to the SI benchmark.` : "SI hours benchmark reached.";
+  const pendingText = pending > 0 ? ` ${formatHours(pending)} hours await confirmation.` : "";
+  document.getElementById("hoursSummary").textContent = progress + pendingText;
 }
 
 function renderRoadmap() {
@@ -769,6 +853,7 @@ function renderRoadmap() {
         <span class="phase-date">${phase.phase}</span>
         <h3>${phase.title}</h3>
         <div>${tasksHtml}</div>
+        <p class="source-links">${sourceLinks(phase.sources)}</p>
       </div>
     `;
   }).join("");
@@ -782,10 +867,10 @@ function attachEvents() {
     const isDark = document.documentElement.getAttribute("data-theme") === "dark";
     if (isDark) {
       document.documentElement.removeAttribute("data-theme");
-      localStorage.setItem(STORAGE_KEYS.theme, "light");
+      savePreference(STORAGE_KEYS.theme, "light");
     } else {
       document.documentElement.setAttribute("data-theme", "dark");
-      localStorage.setItem(STORAGE_KEYS.theme, "dark");
+      savePreference(STORAGE_KEYS.theme, "dark");
     }
     updateThemeBtnLabel();
   });
@@ -801,47 +886,51 @@ function attachEvents() {
       try {
         await navigator.share(shareData);
         return;
-      } catch (_) {}
+      } catch (error) {
+        if (error.name === "AbortError") return;
+      }
     }
     try {
       await navigator.clipboard.writeText(window.location.href);
-      const btn = document.getElementById("shareBtn");
-      const prev = btn.textContent;
-      btn.textContent = "✓ Link Copied";
-      setTimeout(() => (btn.textContent = prev), 1800);
-    } catch (_) {
-      window.print();
+      const button = document.getElementById("shareBtn");
+      button.textContent = "✓ Copied";
+      setTimeout(() => { button.textContent = "↗ Share"; }, 1800);
+    } catch {
+      window.prompt("Copy the guide link", window.location.href);
     }
   });
 
-  document.getElementById("printBtn")?.addEventListener("click", () => window.print());
-
-  // Region filter chips
-  document.getElementById("regionFilters")?.addEventListener("click", (e) => {
-    const chip = e.target.closest("[data-region]");
-    if (!chip) return;
-    activeRegion = chip.dataset.region;
-    document.querySelectorAll("[data-region]").forEach((el) => el.classList.toggle("active", el === chip));
-    renderPrograms();
+  document.getElementById("printBtn").addEventListener("click", () => window.print());
+  const scholarshipNotes = document.getElementById("scholarshipNotes");
+  document.getElementById("openScholarshipNotes").addEventListener("click", () => { scholarshipNotes.open = true; });
+  let notesWereOpen;
+  window.addEventListener("beforeprint", () => {
+    notesWereOpen = scholarshipNotes.open;
+    scholarshipNotes.open = true;
   });
+  window.addEventListener("afterprint", () => { scholarshipNotes.open = notesWereOpen; });
 
-  // Funding filter chips
-  document.getElementById("fundingFilters")?.addEventListener("click", (e) => {
-    const chip = e.target.closest("[data-funding]");
-    if (!chip) return;
-    activeFunding = chip.dataset.funding;
-    document.querySelectorAll("[data-funding]").forEach((el) => el.classList.toggle("active", el === chip));
-    renderPrograms();
-  });
-
-  // IELTS filter chips
-  document.getElementById("ieltsFilters")?.addEventListener("click", (e) => {
-    const chip = e.target.closest("[data-ielts]");
-    if (!chip) return;
-    activeIelts = chip.dataset.ielts;
-    document.querySelectorAll("[data-ielts]").forEach((el) => el.classList.toggle("active", el === chip));
-    renderPrograms();
-  });
+  // Each filter group has one active button and can be combined with the others.
+  const filters = [
+    ["regionFilters", "region", value => { activeRegion = value; }],
+    ["fundingFilters", "funding", value => { activeFunding = value; }],
+    ["ieltsFilters", "ielts", value => { activeIelts = value; }]
+  ];
+  for (const [groupId, key, setValue] of filters) {
+    const group = document.getElementById(groupId);
+    const buttons = group.querySelectorAll("button");
+    buttons.forEach(button => button.setAttribute("aria-pressed", String(button.classList.contains("active"))));
+    group.addEventListener("click", e => {
+      const selected = e.target.closest("button");
+      if (!selected) return;
+      setValue(selected.dataset[key]);
+      buttons.forEach(button => {
+        button.classList.toggle("active", button === selected);
+        button.setAttribute("aria-pressed", String(button === selected));
+      });
+      renderPrograms();
+    });
+  }
 
   // Search input
   document.getElementById("programSearch")?.addEventListener("input", (e) => {
@@ -859,7 +948,7 @@ function attachEvents() {
       } else {
         starredIds.push(id);
       }
-      localStorage.setItem(STORAGE_KEYS.starred, JSON.stringify(starredIds));
+      savePreference(STORAGE_KEYS.starred, JSON.stringify(starredIds));
       renderPrograms();
       return;
     }
@@ -870,7 +959,8 @@ function attachEvents() {
       const details = document.getElementById(`details-${id}`);
       if (details) {
         const isOpen = details.classList.toggle("open");
-        toggleBtn.textContent = isOpen ? "Hide Rules ▴" : "Key Rules & Tips ▾";
+        toggleBtn.setAttribute("aria-expanded", String(isOpen));
+        toggleBtn.textContent = isOpen ? "Hide details ▴" : "Entry and funding details ▾";
       }
     }
   });
@@ -884,29 +974,27 @@ function attachEvents() {
   });
 
   // Hours calculator inputs
-  document.getElementById("orgRows")?.addEventListener("input", (e) => {
-    const idx = Number(e.target.dataset.orgIdx);
-    const field = e.target.dataset.field;
-    if (Number.isNaN(idx) || !field) return;
-
-    if (e.target.type === "checkbox") {
-      orgsState[idx][field] = e.target.checked;
-    } else {
-      orgsState[idx][field] = e.target.value;
+  document.getElementById("orgRows").addEventListener("input", (event) => {
+    const input = event.target;
+    const field = input.dataset.field;
+    if (!field) return;
+    const row = input.closest("[data-org-idx]");
+    const entry = orgsState[Number(row.dataset.orgIdx)];
+    entry[field] = input.type === "checkbox" ? input.checked : input.value;
+    if (["name", "hrsPerWeek", "weeks"].includes(field)) {
+      entry.documented = false;
+      row.querySelector('[data-field="documented"]').checked = false;
     }
-    localStorage.setItem(STORAGE_KEYS.hours, JSON.stringify(orgsState));
-
-    if (field === "hrsPerWeek" || field === "weeks") {
-      const headerStrong = e.target.closest(".org-row")?.querySelector(".org-row-header strong");
-      if (headerStrong) {
-        const sub = Math.max(
-          0,
-          Math.round((Number(orgsState[idx].hrsPerWeek) || 0) * (Number(orgsState[idx].weeks) || 0))
-        );
-        headerStrong.textContent = `${sub.toLocaleString()} hrs`;
-      }
+    if (field === "documented" && entry.documented) {
+      entry.needsReview = false;
+      row.querySelector("[data-import-note]").hidden = true;
     }
     updateHoursSummary();
+    try {
+      localStorage.setItem(HOURS_LOG_KEY, JSON.stringify(orgsState));
+    } catch {
+      document.getElementById("hoursSaveNote").hidden = false;
+    }
   });
 
   // Roadmap checkboxes
@@ -914,13 +1002,13 @@ function attachEvents() {
     const taskId = e.target.dataset.task;
     if (!taskId) return;
     completedTasks[taskId] = e.target.checked;
-    localStorage.setItem(STORAGE_KEYS.tasks, JSON.stringify(completedTasks));
+    savePreference(STORAGE_KEYS.tasks, JSON.stringify(completedTasks));
     renderRoadmap();
   });
 
   document.getElementById("resetChecklist")?.addEventListener("click", () => {
     completedTasks = {};
-    localStorage.setItem(STORAGE_KEYS.tasks, JSON.stringify(completedTasks));
+    savePreference(STORAGE_KEYS.tasks, JSON.stringify(completedTasks));
     renderRoadmap();
   });
 }
